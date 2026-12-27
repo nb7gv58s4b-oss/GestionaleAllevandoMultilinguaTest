@@ -1930,7 +1930,15 @@ function dashboardPdfTabella(doc, intestazioni, righe, y, opzioni = {}) {
         "RNA femmina storica", "Anno femmina", "Numero anello femmina", "Mutazione femmina",
         "Note", "Covate", "Uova", "Pulli", "Soggetti", "Maschio", "Femmina",
         "Specie", "Sesso", "Data nascita", "Data inanellamento", "Data svezzamento",
-        "Uovo di provenienza", "Provenienza", "Mutazione", "Esito", "Numero"
+        "Uovo di provenienza", "Provenienza", "Mutazione", "Esito", "Numero",
+        "Indicatore", "Valore", "Coppie con stagione registrata", "Stagioni/coppie", "Covate registrate",
+        "Uova non feconde", "Uova schiuse", "Uova non schiuse", "Uova da verificare", "Pulli morti nell'uovo",
+        "Pulli svezzati", "Pulli trasferiti", "Pulli collegati a riproduttore in archivio", "Riproduttori/antenati in genealogia",
+        "Uova della covata", "Pulli della covata", "N. uovo", "Esito speratura", "Gabbia non indicata",
+        "Specie non indicata", "Mutazione non indicata", "Programmato", "Programmata", "In corso", "In cova",
+        "Conclusa", "Da verificare", "Fecondo", "Non fecondo", "Schiuso", "Non schiuso", "Pullo morto nell'uovo",
+        "programmata", "in corso", "in cova", "conclusa", "non fecondo", "schiuso", "non schiuso", "da verificare",
+        "Integro", "Rotto", "Espulso dal nido", "Rimosso dall'allevatore", "Vivo", "Deceduto", "Trasferito"
     ]);
     const corpo = righe.length
         ? righe.map(riga => riga.map(cella =>
