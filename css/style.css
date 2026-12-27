@@ -926,3 +926,20 @@ input:focus, select:focus {
     #allevando-language-control { top: 8px; right: 8px; padding: 4px 6px; }
     #allevando-language-control select { min-height: 28px; font-size: 11px; }
 }
+
+
+/* Selettore lingua: area superiore riservata per evitare sovrapposizioni alle tabelle. */
+body { padding-top: 64px; }
+#allevando-language-control {
+  position: fixed; top: 10px; right: 12px; z-index: 100000;
+  display: flex; align-items: center; gap: 7px;
+  width: auto; margin: 0; padding: 6px 9px;
+  background: #fff; border: 1px solid #dfe6df; border-radius: 10px;
+  box-shadow: 0 3px 14px rgba(23,75,56,.14);
+}
+#allevando-language-control select { width: auto; min-width: 112px; min-height: 34px; padding: 5px 8px; }
+@media (max-width: 600px) {
+  body { padding-top: 66px; }
+  #allevando-language-control { top: 8px; right: 8px; padding: 4px 7px; }
+  #allevando-language-control select { min-width: 104px; font-size: 13px; }
+}
