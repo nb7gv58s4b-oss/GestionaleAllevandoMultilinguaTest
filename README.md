@@ -1,34 +1,30 @@
-# ALLEVANDO Smart Breeding – integrazione multilingua
+ALLEVANDO Smart Breeding - correzioni multilingua
 
-Copia del gestionale ricevuto il 27/12/2026, con modulo i18n condiviso e integrazione della localizzazione nell'esportazione PDF.
+File da sostituire nella repository di test:
+- js/i18n.js
+- js/app.js
+- css/style.css
+- coppia.html
+- covata.html
 
-## Lingue
-Italiano (predefinito), English, Español, Français, Deutsch e Português.
+Non sono inclusi index.html, nfc.html, config.js e supabase.js perché non sono stati modificati.
+La pagina nfc.html resta esclusa dal multilingua e in italiano.
 
-## Funzionamento
-- Il selettore lingua viene inserito nelle cinque pagine multilingua: dashboard, coppia, covata e recupero/impostazione password.
-- La preferenza viene salvata nel browser con la chiave `allevando_language_v1`.
-- Le pagine coppia e covata caricano il modulo anche quando sono aperte direttamente tramite Smart Card NFC; la lingua scelta resta salvata nel browser.
-- Il modulo traduce esclusivamente i testi corrispondenti alle chiavi presenti nei dizionari; le stringhe non presenti restano nella lingua originale.
-- L'esportazione PDF usa la lingua selezionata per intestazioni, titoli, intestazioni tabella, messaggi di esportazione e formattazione della data.
-- I valori dei dati provenienti dal database e inseriti dall'allevatore non vengono inviati nuovamente né modificati da questo modulo.
+Modifiche incluse:
+- integrazioni e correzioni dei dizionari nelle cinque lingue aggiuntive;
+- etichette accessibili del selettore lingua tradotte;
+- traduzione degli attributi placeholder anche nelle textarea;
+- correzioni alle etichette e ai valori statici dell'esportazione PDF;
+- controllo preventivo del numero anello completo (RNA-anno-numero) prima dell'inserimento di un pullo;
+- riserva di spazio superiore per evitare che il selettore copra le intestazioni;
+- coefficienti visualizzati con separatore decimale punto.
 
-## File aggiunti e modificati
-- `js/i18n.js`: selettore, persistenza della lingua e dizionari.
-- `js/app.js`: collegamento della lingua selezionata ai testi e alle intestazioni dell'esportazione PDF.
-- `css/style.css`: stile del selettore.
-- Le pagine `index.html`, `coppia.html`, `covata.html`, `recupero-password.html` e `nuova-password.html` caricano il modulo condiviso. `nfc.html` resta intenzionalmente in italiano e non carica il modulo multilingua.
+Verifiche eseguite:
+- node --check su i18n.js e app.js;
+- controllo sintattico degli script inline di coppia.html e covata.html.
 
-## Percorsi
-I file sono collocati nei percorsi attesi dai riferimenti HTML: `index.html`, `coppia.html`, `covata.html`, `nfc.html`, `recupero-password.html`, `nuova-password.html`, `js/` e `css/`.
-
-## Verifiche eseguite
-- Controllo sintattico Node.js di `js/app.js` e `js/i18n.js`.
-- Verifica del caricamento di `js/i18n.js` nelle cinque pagine multilingua e dell’esclusione di `nfc.html`, che resta in italiano.
-- Audit dei testi statici delle cinque pagine, dei messaggi applicativi dinamici e delle etichette PDF nelle cinque lingue aggiuntive.
-- Controllo della sintassi JavaScript e dei collegamenti agli script.
-
-## Limiti da considerare prima della pubblicazione
-Non è stato possibile eseguire un collaudo browser end-to-end con sessione Supabase reale. Le traduzioni sono gestite tramite dizionari espliciti, con supporto anche ai messaggi dinamici che aggiungono valori (ad esempio percentuali, numeri e dettagli di errore). L’audit statico e dei messaggi presenti nel codice non ha rilevato stringhe applicative non tradotte, salvo termini tecnici o valori che devono restare invariati. Non è stato possibile eseguire un collaudo browser end-to-end con una sessione Supabase reale: prima della pubblicazione è quindi necessario verificare i flussi autenticati e l’esportazione PDF con dati di test.
-
-Nessuna modifica al database, alle policy RLS, alle funzioni SQL o ai valori salvati in Supabase è inclusa.
+Limiti:
+- non è stato eseguito un collaudo browser end-to-end con sessione Supabase;
+- il controllo duplicati è preventivo lato client e si basa sulle righe visibili tramite RLS; non sostituisce un vincolo UNIQUE nel database e non protegge da inserimenti simultanei;
+- i campi data nativi possono seguire anche le impostazioni locali del browser/dispositivo, oltre all'attributo lang della pagina;
+- il contenuto inserito dall'allevatore (specie, mutazioni, note, provenienza e identificativi) non viene tradotto.
