@@ -386,7 +386,7 @@ margin:4px 0;
 <section id="emptySheetPanel" class="dangerPanel">
 <h2>SVUOTA SCHEDA</h2>
 <p>Questa funzione elimina definitivamente la coppia e tutti i dati riproduttivi collegati a questa Smart Card.</p>
-<div class="dangerNotice"><strong>Attenzione:</strong> l'operazione non può essere annullata direttamente dall'interfaccia. Prima della cancellazione verrà creato un backup completo dei dati, conservato nell'archivio protetto di ALLEVANDO.</div>
+<div class="dangerNotice"><strong>Attenzione:</strong> l'operazione non può essere annullata direttamente dall'interfaccia. La procedura non crea backup. Prima di procedere, esporta e salva il PDF della scheda se desideri conservarne una copia.</div>
 <div class="dangerSummary">
 <strong>Dati che verranno eliminati:</strong>
 <ul>
@@ -401,7 +401,7 @@ margin:4px 0;
 <li>Account dell'allevatore.</li>
 <li>Archivio generale dei riproduttori.</li>
 <li>Smart Card e codici QR, che verranno scollegati e potranno essere riutilizzati.</li>
-<li>Backup completo dell'operazione.</li>
+
 </ul>
 <hr>
 <form id="emptySheetForm">
@@ -1567,13 +1567,13 @@ const autenticazionePassword=(payload.amr||[]).find(metodo=>metodo.method==="pas
 if(!autenticazionePassword||!autenticazionePassword.timestamp)throw new Error("Supabase non conferma una recente autenticazione tramite password.");
 const secondiTrascorsi=Math.floor(Date.now()/1000)-Number(autenticazionePassword.timestamp);
 if(secondiTrascorsi<0||secondiTrascorsi>300)throw new Error("La riconferma della password non risulta recente. Ripeti l'operazione.");
-message("emptySheetMessage","Password verificata. Creazione del backup e svuotamento della scheda...");
+message("emptySheetMessage","Password verificata. Svuotamento della scheda in corso...");
 const {data,error}=await client.rpc("svuota_scheda_da_tag",{p_codice:codiceTag});
 if(error)throw new Error(error.message);
 if(!data||data.successo!==true)throw new Error(data?.messaggio||data?.errore||"Svuotamento non completato.");
 $("emptyPassword").value="";
 $("emptyConfirmation").value="";
-message("globalMessage","Scheda svuotata correttamente. Backup creato. La Smart Card è pronta per una nuova configurazione.","success");
+message("globalMessage","Scheda svuotata correttamente. La Smart Card è pronta per una nuova configurazione.","success");
 coppia=null;
 stagioni=[];
 stagioneSelezionata=null;
