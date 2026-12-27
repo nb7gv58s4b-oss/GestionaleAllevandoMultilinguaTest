@@ -355,7 +355,7 @@ non soltanto la covata attualmente aperta.
 <label for="emptyPassword">Conferma la tua password</label>
 <input id="emptyPassword" type="password" autocomplete="current-password" required>
 
-<label for="emptyConfirmation">Per confermare, scrivi esattamente: SVUOTA COPPIA</label>
+<label for="emptyConfirmation">Per confermare, digita esattamente: SVUOTA COPPIA</label>
 <input id="emptyConfirmation" type="text" autocomplete="off" required>
 
 <button type="submit" id="emptySheetButton" class="dangerButton" disabled>
@@ -1324,6 +1324,20 @@ async function addChick(){
    $("newChickYear").value,
    $("newChickNumber").value
   );
+
+  // Controllo preventivo duplicati: l'intera anilla contiene RNA + anno + numero.
+  // La policy RLS limita la ricerca ai dati visibili all'allevatore autenticato.
+  if(anello){
+   const {data:duplicati,error:duplicateError}=await client
+    .from("pulli")
+    .select("id,anello")
+    .ilike("anello",anello)
+    .limit(1);
+   if(duplicateError)throw duplicateError;
+   if(Array.isArray(duplicati)&&duplicati.length){
+    throw new Error("Anello già registrato: "+anello);
+   }
+  }
 
   const {error}=await client.from("pulli").insert({
    covata_id:covata.id,
