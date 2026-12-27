@@ -407,7 +407,7 @@ margin:4px 0;
 <form id="emptySheetForm">
 <label for="emptyPassword">Conferma la password del tuo account</label>
 <input id="emptyPassword" class="dangerInput" type="password" autocomplete="current-password" required placeholder="Inserisci la password">
-<label for="emptyConfirmation">Digita esattamente SVUOTA COPPIA</label>
+<label for="emptyConfirmation">Per confermare, digita esattamente: SVUOTA COPPIA</label>
 <input id="emptyConfirmation" class="dangerInput" type="text" autocomplete="off" required placeholder="SVUOTA COPPIA">
 <button id="emptySheetButton" class="dangerButton" type="submit">SVUOTA SCHEDA</button>
 <p id="emptySheetMessage" class="dangerMessage"></p>
@@ -1050,7 +1050,7 @@ const coefficiente=Number(riepilogo.coefficiente_parziale_percentuale||0);
 const risultato=document.createElement("div");
 const coeff=document.createElement("p");
 coeff.className="consanguinityCoefficient";
-coeff.textContent=(incompleta?"Coefficiente sui dati registrati: ":"Coefficiente di consanguineità: ")+coefficiente.toFixed(6).replace(".",",")+"%";
+coeff.textContent=(incompleta?"Coefficiente sui dati registrati: ":"Coefficiente di consanguineità: ")+coefficiente.toFixed(6)+"%";
 risultato.appendChild(coeff);
 
 if(antenatiComuni.length){
@@ -1069,7 +1069,7 @@ const th=document.createElement("th");th.textContent=testo;intestazione.appendCh
 tabella.appendChild(intestazione);
 
 antenatiComuni.forEach(a=>{
-aggiungiRigaConsanguineita(tabella,[a.antenato_anello||"Non indicato",a.generazioni_dal_maschio,a.generazioni_dalla_femmina,Number(a.contributo_percentuale||0).toFixed(6).replace(".",",")+"%"]);
+aggiungiRigaConsanguineita(tabella,[a.antenato_anello||"Non indicato",a.generazioni_dal_maschio,a.generazioni_dalla_femmina,Number(a.contributo_percentuale||0).toFixed(6)+"%"]);
 /* I percorsi tecnici del database non vengono mostrati: le distanze
    nelle colonne sopra sono più semplici da leggere. */
 });
@@ -1546,7 +1546,7 @@ if(!coppia||!codiceTag){message("emptySheetMessage","Impossibile identificare la
 const password=$("emptyPassword").value;
 const conferma=$("emptyConfirmation").value;
 if(!password){message("emptySheetMessage","Inserisci la password del tuo account.","error");return}
-if(conferma!=="SVUOTA COPPIA"){message("emptySheetMessage","La frase di conferma non è corretta. Digita esattamente SVUOTA COPPIA.","error");return}
+if(conferma!=="SVUOTA COPPIA"){message("emptySheetMessage","La frase di conferma non è corretta. Per confermare, digita esattamente: SVUOTA COPPIA.","error");return}
 
 const button=$("emptySheetButton");
 button.disabled=true;
