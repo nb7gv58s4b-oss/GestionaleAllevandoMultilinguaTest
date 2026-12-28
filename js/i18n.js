@@ -73,7 +73,7 @@
     de: {
       'Accoppiato':'Verpaart','Disponibile':'Verfügbar','Ceduto':'Abgegeben','Deceduto':'Verstorben','Nato in allevamento':'In der Zucht geboren','Registrato manualmente':'Manuell registriert',
 
-      'Il gestionale intelligente per l\'allevamento ornitologico':'Das intelligente Verwaltungssystem für die Vogelzucht','Accedi al tuo allevamento':'Bei deiner Zucht anmelden','Accedi':'Anmelden','Password dimenticata?':'Passwort vergessen?','Gestione intelligente dell\'allevamento':'Intelligente Zuchtverwaltung','Esci':'Abmelden','AREA PERSONALE':'PERSÖNLICHER BEREICH','Il tuo allevamento':'Deine Zucht','La situazione del tuo allevamento, a colpo d\'occhio.':'Der Überblick über deine Zucht auf einen Blick.','Stagione riproduttiva':'Zuchtsaison','Caricamento...':'Wird geladen...','Esporta PDF':'PDF exportieren','SOGGETTI PRESENTI':'REGISTRIERTE VÖGEL','UOVA DEPOSTE':'GELEGTE EIER','Uova della stagione selezionata':'Eier der ausgewählten Saison','PULLI NATI':'GESCHLÜPFTE JUNGVÖGEL','Nascite della stagione selezionata':'Schlupfe der ausgewählten Saison','ATTIVITÀ':'AKTIVITÄT','Promemoria':'Erinnerungen','Le operazioni da tenere sotto controllo.':'Anstehende Aufgaben im Blick behalten.','Caricamento promemoria...':'Erinnerungen werden geladen...','ARCHIVIO GENERALE':'ALLGEMEINES ARCHIV','Registro generale soggetti':'Allgemeines Vogelregister','Cerca soggetto':'Vogel suchen','Stagione':'Saison','Tutte le stagioni':'Alle Saisons','Coppia':'Paar','Tutte le coppie':'Alle Paare','Caricamento registro...':'Register wird geladen...','ARCHIVIO GENEALOGICO':'STAMMBAUMARCHIV','Ricerca genealogica':'Stammbaumsuche','Numero completo dell\'anello':'Vollständige Ringnummer','Cerca genealogia':'Stammbaum suchen','LE TUE SMART CARD':'DEINE SMART CARDS','Le mie coppie':'Meine Paare','DATI ALLEVATORE':'ZÜCHTERDATEN','Impostazioni allevatore':'Züchtereinstellungen','RNA dell\'allevatore':'RNA des Züchters','Salva RNA':'RNA speichern','ARCHIVIO RIPRODUTTORI':'ZUCHTVOGELARCHIV','Registra un nuovo soggetto':'Neuen Vogel registrieren','RNA':'RNA','Anno dell\'anello':'Ringjahr','Numero anello':'Ringnummer','Sesso':'Geschlecht','Seleziona il sesso':'Geschlecht auswählen','Maschio':'Männlich','Femmina':'Weiblich','Non determinato':'Nicht bestimmt','Specie':'Art','Mutazione':'Mutation','Provenienza':'Herkunft','Registra soggetto':'Vogel registrieren','Gestione digitale della coppia':'Digitale Paarverwaltung','Torna alla dashboard':'Zurück zum Dashboard','Password provvisoria':'Temporäres Passwort','Nuova password':'Neues Passwort','Conferma nuova password':'Neues Passwort bestätigen','Configura la tua prima coppia':'Erstes Paar einrichten','Attenzione:':'Achtung:','Crea la coppia e apri la scheda':'Paar erstellen und Datensatz öffnen','Crea una nuova stagione':'Neue Saison erstellen','Anno della nuova stagione':'Jahr der neuen Saison','Crea nuova stagione':'Neue Saison erstellen','Riproduttori della stagione':'Zuchtvögel der Saison','Salva riproduttori della stagione':'Zuchtvögel der Saison speichern','Gabbia della coppia':'Käfig des Paares','Gabbia':'Käfig','Salva gabbia':'Käfig speichern','Genealogia e parentela':'Stammbaum und Verwandtschaft','Informazioni genealogiche':'Stammb 정보를','Consultazione della parentela':'Verwandtschaft abfragen','Primo riproduttore':'Erster Zuchtvogel','Secondo riproduttore':'Zweiter Zuchtvogel','Analizza parentela':'Verwandtschaft analysieren','Registra una parentela':'Verwandtschaft erfassen','Tipo di parentela':'Verwandtschaftsart','Genitore':'Elternteil','Figlio':'Nachkomme','Descrizione della parentela':'Beschreibung der Verwandtschaft','Provenienza dell\'informazione':'Informationsquelle','Dichiarazione dell\'allevatore':'Angabe des Züchters','Documentazione esterna':'Externe Dokumentation','Informazione del cedente':'Information des Vorbesitzers','Linea di parentela':'Verwandtschaftslinie','Non determinata':'Nicht bestimmt','Materna':'Mütterlich','Paterna':'Väterlich','Entrambe':'Beide','Note e riferimenti documentali':'Notizen und Dokumentverweise','Registra parentela':'Verwandtschaft speichern','Annulla modifica':'Änderungen abbrechen','Parentele registrate':'Erfasste Verwandtschaften','Nuova covata':'Neue Brut','Numero covata':'Brutnummer','Data deposizione':'Lege-Datum','Crea covata':'Brut erstellen','Covate della stagione':'Bruten der Saison','Nessuna covata registrata.':'Keine Bruten registriert.','Scheda covata':'Brutdatensatz','Riepilogo della covata':'Brutübersicht','Uova deposte':'Gelegte Eier','Uova registrate':'Erfasste Eier','Uova feconde':'Befruchtete Eier','Uova non feconde':'Unbefruchtete Eier','Uova schiuse':'Geschlüpfte Eier','Uova non schiuse':'Nicht geschlüpfte Eier','Pulli morti nell\'uovo':'Im Ei verstorbene Jungvögel','Uova da verificare':'Zu prüfende Eier','Pulli nati / registrati':'Geschlüpfte / registrierte Jungvögel','Pulli svezzati':'Abgesetzte Jungvögel','Dati generali della covata':'Allgemeine Brutdaten','Stato':'Status','Da definire':'Noch festzulegen','Programmata':'Geplant','In corso':'In Bearbeitung','In cova':'In Brut','Schiusa':'Schlupf','Conclusa':'Abgeschlossen','Data deposizione (primo uovo)':'Lege-Datum (erstes Ei)','Intervallo tra deposizioni (giorni)':'Abstand zwischen Eiablagen (Tage)','Inizio cova':'Brutbeginn','Giorni per la speratura':'Tage bis zum Schieren','Speratura prevista (calcolo automatico)':'Voraussichtliches Schieren (automatisch)','Speratura effettiva':'Tatsächliches Schieren','Giorni per la schiusa':'Tage bis zum Schlupf','Schiusa prevista (calcolo automatico)':'Voraussichtlicher Schlupf (automatisch)','Schiusa effettiva':'Tatsächlicher Schlupf','Giorni per l\'inanellamento':'Tage bis zur Beringung','Uova deposte (totale)':'Gelegte Eier (gesamt)','Uova feconde (calcolo automatico)':'Befruchtete Eier (automatisch)','Note della covata':'Brutnotizen','Salva modifiche covata':'Brutänderungen speichern','Caricamento uova...':'Eier werden geladen...','Registra un nuovo pullo':'Neuen Jungvogel registrieren','Anno anello':'Ringjahr','Numero anello':'Ringnummer','Da determinare':'Noch zu bestimmen','Data nascita':'Schlupfdatum','Data inanellamento (calcolo automatico)':'Beringungsdatum (automatisch)','Data svezzamento':'Absetzdatum','Uovo di provenienza (facoltativo)':'Herkunftsei (optional)','Non specificato':'Nicht angegeben','Vivo':'Lebend','Deceduto':'Verstorben','Da verificare':'Zu prüfen','Note':'Notizen','Registra pullo':'Jungvogel registrieren','Pulli registrati':'Registrierte Jungvögel','Caricamento pulli...':'Jungvögel werden geladen...','Modifica pulli':'Jungvögel bearbeiten','Programmazione Smart Card NFC':'NFC-Smart-Cards programmieren','Accesso amministratore':'Administrator-Anmeldung','Gestione Smart Card allevatore':'Smart-Card-Verwaltung des Züchters','Email dell\'allevatore':'E-Mail des Züchters','Carica Smart Card':'Smart Cards laden','Smart Card assegnate':'Zugewiesene Smart Cards','Copia tutti i collegamenti':'Alle Links kopieren','Crea nuove Smart Card':'Neue Smart Cards erstellen','Numero di Smart Card da creare':'Anzahl der zu erstellenden Smart Cards','Crea e assegna Smart Card':'Smart Cards erstellen und zuweisen','Recupero della password':'Passwort wiederherstellen','Invia il link di recupero':'Wiederherstellungslink senden','Torna alla pagina di accesso':'Zurück zur Anmeldung','Impostazione nuova password':'Neues Passwort festlegen','Crea una nuova password':'Neues Passwort erstellen','Verifica del collegamento in corso...':'Link wird überprüft...','Salva nuova password':'Neues Passwort speichern','Caricamento della scheda...':'Datensatz wird geladen...'
+      'Il gestionale intelligente per l\'allevamento ornitologico':'Das intelligente Verwaltungssystem für die Vogelzucht','Accedi al tuo allevamento':'Melden Sie sich bei Ihrer Zucht an','Accedi':'Anmelden','Password dimenticata?':'Passwort vergessen?','Gestione intelligente dell\'allevamento':'Intelligente Zuchtverwaltung','Esci':'Abmelden','AREA PERSONALE':'PERSÖNLICHER BEREICH','Il tuo allevamento':'Ihre Zucht','La situazione del tuo allevamento, a colpo d\'occhio.':'Ihre Zucht auf einen Blick.','Stagione riproduttiva':'Zuchtsaison','Caricamento...':'Wird geladen...','Esporta PDF':'PDF exportieren','SOGGETTI PRESENTI':'REGISTRIERTE VÖGEL','UOVA DEPOSTE':'GELEGTE EIER','Uova della stagione selezionata':'Eier der ausgewählten Saison','PULLI NATI':'GESCHLÜPFTE JUNGVÖGEL','Nascite della stagione selezionata':'Schlupfe der ausgewählten Saison','ATTIVITÀ':'AKTIVITÄT','Promemoria':'Erinnerungen','Le operazioni da tenere sotto controllo.':'Anstehende Aufgaben im Blick behalten.','Caricamento promemoria...':'Erinnerungen werden geladen...','ARCHIVIO GENERALE':'ALLGEMEINES ARCHIV','Registro generale soggetti':'Allgemeines Vogelregister','Cerca soggetto':'Vogel suchen','Stagione':'Saison','Tutte le stagioni':'Alle Saisons','Coppia':'Paar','Tutte le coppie':'Alle Paare','Caricamento registro...':'Register wird geladen...','ARCHIVIO GENEALOGICO':'STAMMBAUMARCHIV','Ricerca genealogica':'Stammbaumsuche','Numero completo dell\'anello':'Vollständige Ringnummer','Cerca genealogia':'Stammbaum suchen','LE TUE SMART CARD':'IHRE SMART CARDS','Le mie coppie':'Meine Paare','DATI ALLEVATORE':'ZÜCHTERDATEN','Impostazioni allevatore':'Züchtereinstellungen','RNA dell\'allevatore':'RNA des Züchters','Salva RNA':'RNA speichern','ARCHIVIO RIPRODUTTORI':'ZUCHTVOGELARCHIV','Registra un nuovo soggetto':'Neuen Vogel registrieren','RNA':'RNA','Anno dell\'anello':'Ringjahr','Numero anello':'Ringnummer','Sesso':'Geschlecht','Seleziona il sesso':'Geschlecht auswählen','Maschio':'Männlich','Femmina':'Weiblich','Non determinato':'Nicht bestimmt','Specie':'Art','Mutazione':'Mutation','Provenienza':'Herkunft','Registra soggetto':'Vogel registrieren','Gestione digitale della coppia':'Digitale Paarverwaltung','Torna alla dashboard':'Zurück zum Dashboard','Password provvisoria':'Temporäres Passwort','Nuova password':'Neues Passwort','Conferma nuova password':'Neues Passwort bestätigen','Configura la tua prima coppia':'Erstes Paar einrichten','Attenzione:':'Achtung:','Crea la coppia e apri la scheda':'Paar erstellen und Datensatz öffnen','Crea una nuova stagione':'Neue Saison erstellen','Anno della nuova stagione':'Jahr der neuen Saison','Crea nuova stagione':'Neue Saison erstellen','Riproduttori della stagione':'Zuchtvögel der Saison','Salva riproduttori della stagione':'Zuchtvögel der Saison speichern','Gabbia della coppia':'Käfig des Paares','Gabbia':'Käfig','Salva gabbia':'Käfig speichern','Genealogia e parentela':'Stammbaum und Verwandtschaft','Informazioni genealogiche':'Stammb 정보를','Consultazione della parentela':'Verwandtschaft abfragen','Primo riproduttore':'Erster Zuchtvogel','Secondo riproduttore':'Zweiter Zuchtvogel','Analizza parentela':'Verwandtschaft analysieren','Registra una parentela':'Verwandtschaft erfassen','Tipo di parentela':'Verwandtschaftsart','Genitore':'Elternteil','Figlio':'Nachkomme','Descrizione della parentela':'Beschreibung der Verwandtschaft','Provenienza dell\'informazione':'Informationsquelle','Dichiarazione dell\'allevatore':'Angabe des Züchters','Documentazione esterna':'Externe Dokumentation','Informazione del cedente':'Information des Vorbesitzers','Linea di parentela':'Verwandtschaftslinie','Non determinata':'Nicht bestimmt','Materna':'Mütterlich','Paterna':'Väterlich','Entrambe':'Beide','Note e riferimenti documentali':'Notizen und Dokumentverweise','Registra parentela':'Verwandtschaft speichern','Annulla modifica':'Änderungen abbrechen','Parentele registrate':'Erfasste Verwandtschaften','Nuova covata':'Neue Brut','Numero covata':'Brutnummer','Data deposizione':'Lege-Datum','Crea covata':'Brut erstellen','Covate della stagione':'Bruten der Saison','Nessuna covata registrata.':'Keine Bruten registriert.','Scheda covata':'Brutdatensatz','Riepilogo della covata':'Brutübersicht','Uova deposte':'Gelegte Eier','Uova registrate':'Erfasste Eier','Uova feconde':'Befruchtete Eier','Uova non feconde':'Unbefruchtete Eier','Uova schiuse':'Geschlüpfte Eier','Uova non schiuse':'Nicht geschlüpfte Eier','Pulli morti nell\'uovo':'Im Ei verstorbene Jungvögel','Uova da verificare':'Zu prüfende Eier','Pulli nati / registrati':'Geschlüpfte / registrierte Jungvögel','Pulli svezzati':'Abgesetzte Jungvögel','Dati generali della covata':'Allgemeine Brutdaten','Stato':'Status','Da definire':'Noch festzulegen','Programmata':'Geplant','In corso':'In Bearbeitung','In cova':'In Brut','Schiusa':'Schlupf','Conclusa':'Abgeschlossen','Data deposizione (primo uovo)':'Lege-Datum (erstes Ei)','Intervallo tra deposizioni (giorni)':'Abstand zwischen Eiablagen (Tage)','Inizio cova':'Brutbeginn','Giorni per la speratura':'Tage bis zum Schieren','Speratura prevista (calcolo automatico)':'Voraussichtliches Schieren (automatisch)','Speratura effettiva':'Tatsächliches Schieren','Giorni per la schiusa':'Tage bis zum Schlupf','Schiusa prevista (calcolo automatico)':'Voraussichtlicher Schlupf (automatisch)','Schiusa effettiva':'Tatsächlicher Schlupf','Giorni per l\'inanellamento':'Tage bis zur Beringung','Uova deposte (totale)':'Gelegte Eier (gesamt)','Uova feconde (calcolo automatico)':'Befruchtete Eier (automatisch)','Note della covata':'Brutnotizen','Salva modifiche covata':'Brutänderungen speichern','Caricamento uova...':'Eier werden geladen...','Registra un nuovo pullo':'Neuen Jungvogel registrieren','Anno anello':'Ringjahr','Numero anello':'Ringnummer','Da determinare':'Noch zu bestimmen','Data nascita':'Schlupfdatum','Data inanellamento (calcolo automatico)':'Beringungsdatum (automatisch)','Data svezzamento':'Absetzdatum','Uovo di provenienza (facoltativo)':'Herkunftsei (optional)','Non specificato':'Nicht angegeben','Vivo':'Lebend','Deceduto':'Verstorben','Da verificare':'Zu prüfen','Note':'Notizen','Registra pullo':'Jungvogel registrieren','Pulli registrati':'Registrierte Jungvögel','Caricamento pulli...':'Jungvögel werden geladen...','Modifica pulli':'Jungvögel bearbeiten','Programmazione Smart Card NFC':'NFC-Smart-Cards programmieren','Accesso amministratore':'Administrator-Anmeldung','Gestione Smart Card allevatore':'Smart-Card-Verwaltung des Züchters','Email dell\'allevatore':'E-Mail des Züchters','Carica Smart Card':'Smart Cards laden','Smart Card assegnate':'Zugewiesene Smart Cards','Copia tutti i collegamenti':'Alle Links kopieren','Crea nuove Smart Card':'Neue Smart Cards erstellen','Numero di Smart Card da creare':'Anzahl der zu erstellenden Smart Cards','Crea e assegna Smart Card':'Smart Cards erstellen und zuweisen','Recupero della password':'Passwort wiederherstellen','Invia il link di recupero':'Wiederherstellungslink senden','Torna alla pagina di accesso':'Zurück zur Anmeldung','Impostazione nuova password':'Neues Passwort festlegen','Crea una nuova password':'Neues Passwort erstellen','Verifica del collegamento in corso...':'Link wird überprüft...','Salva nuova password':'Neues Passwort speichern','Caricamento della scheda...':'Datensatz wird geladen...'
     },
     pt: {
       'Accoppiato':'Acasalado','Disponibile':'Disponível','Ceduto':'Cedido','Deceduto':'Falecido','Nato in allevamento':'Nascido no criadouro','Registrato manualmente':'Registado manualmente',
@@ -551,91 +551,202 @@
   Object.assign(D.pt, {'Nessuna covata registrata per questa stagione.':'Não existem ninhadas registadas para esta época.','Accoppiata':'Acasalada','Ceduta':'Cedida','Deceduta':'Falecida','programmata':'programada','in corso':'em curso','in cova':'em incubação','conclusa':'concluída'});
 
 
-  // Secondo giro: copertura dei testi dinamici della scheda covata, delle card e del PDF.
+  // Final audit patch: complete labels and terminology used by clutch, pair cards and PDF.
+  const FINAL_AUDIT_PATCH = {
+    en: {
+      'Relazioni di parentela tra i riproduttori':'Relationships between breeding birds',
+      'Primo riproduttore':'First breeding bird','Secondo riproduttore':'Second breeding bird',
+      'Dichiarazione dell’allevatore':'Breeder statement','Dichiarazione dell\'allevatore':'Breeder statement',
+      'Rimosso dall’allevatore':'Removed by the breeder','RNA allevatore':'Breeder RNA',
+      'Anno':'Year','Anno M':'Year M','Anno F':'Year F',
+      'Uova registrate':'Eggs recorded','Pulli registrati':'Chicks recorded',
+      'Uova feconde (criterio gestionale)':'Fertile eggs (management criterion)',
+      'Azioni':'Actions','Anello':'Ring','Sesso':'Sex','Padre':'Father','Madre':'Mother',
+      'Non registrato':'Not recorded','Non indicata':'Not specified',
+      'Maschio':'Male','Femmina':'Female','— Maschio —':'— Male —','— Femmina —':'— Female —',
+      'Gabbia':'Cage','Deposizione':'Laying date','Mutazione':'Mutation','Stato':'Status',
+      'Uova':'Eggs','Pulli':'Chicks','Salva':'Save','Da calcolare':'To be calculated',
+      'SVUOTA SCHEDA':'CLEAR RECORD','Per confermare, digita esattamente:':'To confirm, type exactly:','Per confermare, digita esattamente: SVUOTA COPPIA':'To confirm, type exactly: CLEAR RECORD',
+      'Conferma la tua password':'Confirm your password','Conferma la password del tuo account':'Confirm your account password',
+      'Inserisci la password':'Enter your password','ATTENZIONE:':'Note:',
+      'Anello già registrato: ':'Ring number already registered: ',
+      'Relationships between breeders':'Relationships between breeding birds',
+      'First breeder':'First breeding bird','Second breeder':'Second breeding bird',
+      'Breeder declarations':'Breeding-bird declarations','Removed by breeder':'Removed by the breeder',
+      'Gabbia: ':'Cage: ',' · Deposizione: ':' · Laying date: ',' · Stato: ':' · Status: ',
+      'Maschio: ':'Male: ','Femmina: ':'Female: ',' · Mutazione: ':' · Mutation: ',
+      'Uova: ':'Eggs: ','Pulli: ':'Chicks: ','Anno: ':'Year: '
+    },
+    es: {
+      'Nuova covata':'Nueva nidada','Numero covata':'Número de nidada','Data deposizione':'Fecha de puesta',
+      'Data deposizione (primo uovo)':'Fecha de puesta (primer huevo)','Covate della stagione':'Nidadas de la temporada',
+      'Nessuna covata registrata.':'No hay nidadas registradas.','Riepilogo della covata':'Resumen de la nidada',
+      'Dati generali della covata':'Datos generales de la nidada','Uova registrate':'Huevos registrados',
+      'Pulli registrati':'Pichones registrados','Uova feconde (criterio gestionale)':'Huevos fértiles (criterio de gestión)',
+      'Uova deposte':'Huevos puestos','Uova non feconde':'Huevos infértiles','Uova schiuse':'Huevos eclosionados',
+      'Uova non schiuse':'Huevos no eclosionados','Pulli morti nell’uovo':'Pichones muertos en el huevo',
+      'Pulli morti nell\'uovo':'Pichones muertos en el huevo','Pulli nati / registrati':'Pichones nacidos / registrados',
+      'Pulli svezzati':'Pichones emancipados','Azioni':'Acciones','Anello':'Anilla','Sesso':'Sexo',
+      'Padre':'Padre','Madre':'Madre','Non registrato':'No registrado','Non indicata':'No indicada',
+      'Maschio':'Macho','Femmina':'Hembra','— Maschio —':'— Macho —','— Femmina —':'— Hembra —',
+      'Gabbia':'Jaula','Deposizione':'Puesta','Mutazione':'Mutación','Stato':'Estado',
+      'Uova':'Huevos','Pulli':'Pichones','Salva':'Guardar','Da calcolare':'Por calcular',
+      'SVUOTA SCHEDA':'VACIAR FICHA','Per confermare, digita esattamente:':'Para confirmar, escribe exactamente:','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escribe exactamente: VACIAR FICHA',
+      'Anello già registrato: ':'Anilla ya registrada: ','ATTENZIONE:':'Nota:',
+      'Accoppiata':'Emparejada','Deceduta':'Fallecida','Registrato manualmente':'Registrada manualmente',
+      'Registrata manualmente':'Registrada manualmente','miraje':'ovoscopia','Miraje':'Ovoscopia',
+      'puesta':'nidada','Puesta':'Nidada','polluelos':'pichones','Polluelos':'Pichones',
+      'Email':'Correo electrónico','Password':'Contraseña','Año de anilla':'Año de anillado',
+      'Fecha de anilla':'Fecha de anillado','Número de anilla':'Número de anilla',
+      'Relazioni di parentela tra i riproduttori':'Relaciones de parentesco entre aves reproductoras',
+      'Primo riproduttore':'Primera ave reproductora','Secondo riproduttore':'Segunda ave reproductora',
+      'Gabbia: ':'Jaula: ',' · Deposizione: ':' · Puesta: ',' · Stato: ':' · Estado: ',
+      'Maschio: ':'Macho: ','Femmina: ':'Hembra: ',' · Mutazione: ':' · Mutación: ',
+      'Uova: ':'Huevos: ','Pulli: ':'Pichones: ','Anno: ':'Año: '
+    },
+    fr: {
+      'Uova registrate':'Œufs enregistrés','Pulli registrati':'Oisillons enregistrés',
+      'Uova feconde (criterio gestionale)':'Œufs fécondés (critère de gestion)',
+      'Anno':'Année','Anno M':'Année M','Anno F':'Année F','Azioni':'Actions',
+      'Anello':'Bague','Sesso':'Sexe','Padre':'Père','Madre':'Mère',
+      'Non registrato':'Non enregistré','Non indicata':'Non indiquée',
+      'Maschio':'Mâle','Femmina':'Femelle','— Maschio —':'— Mâle —','— Femmina —':'— Femelle —',
+      'Gabbia':'Cage','Deposizione':'Ponte','Mutazione':'Mutation','Stato':'État',
+      'Uova':'Œufs','Pulli':'Oisillons','Salva':'Enregistrer','Da calcolare':'À calculer',
+      'SVUOTA SCHEDA':'VIDER LA FICHE','Per confermare, digita esattamente:':'Pour confirmer, saisissez exactement :','Per confermare, digita esattamente: SVUOTA COPPIA':'Pour confirmer, saisissez exactement : VIDER LA FICHE',
+      'Anello già registrato: ':'Bague déjà enregistrée : ','ATTENZIONE:':'Remarque :',
+      'Accoppiata':'Appariée','Deceduta':'Décédée','Registrato manualmente':'Enregistrée manuellement',
+      'Registrata manualmente':'Enregistrée manuellement','Assente':'Absente',
+      'Année de bague':'Année de baguage','Numéro de bague':'Numéro de bague',
+      'Email':'E-mail','Password':'Mot de passe',
+      'Gabbia: ':'Cage : ',' · Deposizione: ':' · Ponte : ',' · Stato: ':' · État : ',
+      'Maschio: ':'Mâle : ','Femmina: ':'Femelle : ',' · Mutazione: ':' · Mutation : ',
+      'Uova: ':'Œufs : ','Pulli: ':'Oisillons : ','Anno: ':'Année : '
+    },
+    de: {
+      'Uova registrate':'Erfasste Eier','Pulli registrati':'Erfasste Jungvögel',
+      'Uova feconde (criterio gestionale)':'Befruchtete Eier (verwaltungstechnisches Kriterium)',
+      'Anno':'Jahr','Anno M':'Jahr M','Anno F':'Jahr W','Azioni':'Aktionen',
+      'Anello':'Ring','Sesso':'Geschlecht','Padre':'Vater','Madre':'Mutter',
+      'Non registrato':'Nicht erfasst','Non indicata':'Nicht angegeben',
+      'Maschio':'Männchen','Femmina':'Weibchen','— Maschio —':'— Männchen —','— Femmina —':'— Weibchen —',
+      'Gabbia':'Käfig','Deposizione':'Legetermin','Mutazione':'Mutation','Stato':'Status',
+      'Uova':'Eier','Pulli':'Jungvögel','Salva':'Speichern','Da calcolare':'Wird berechnet',
+      'SVUOTA SCHEDA':'KARTEIKARTE LEEREN','Per confermare, digita esattamente:':'Gib zur Bestätigung genau Folgendes ein:','Per confermare, digita esattamente: SVUOTA COPPIA':'Gib zur Bestätigung genau Folgendes ein: KARTEIKARTE LEEREN',
+      'Anello già registrato: ':'Ringnummer bereits erfasst: ','ATTENZIONE:':'Hinweis:',
+      'Accoppiata':'Verpaart','Deceduta':'Verstorben','Registrato manualmente':'Manuell erfasst',
+      'Registrata manualmente':'Manuell erfasst','Ringjahr':'Beringungsjahr','Gelege':'Brut','Gelegekarte':'Brutkarte',
+      'Email':'E-Mail','Password':'Passwort',
+      'Gabbia: ':'Käfig: ',' · Deposizione: ':' · Legetermin: ',' · Stato: ':' · Status: ',
+      'Maschio: ':'Männchen: ','Femmina: ':'Weibchen: ',' · Mutazione: ':' · Mutation: ',
+      'Uova: ':'Eier: ','Pulli: ':'Jungvögel: ','Anno: ':'Jahr: '
+    },
+    pt: {
+      'Nova covata':'Nova ninhada','Numero covata':'Número da ninhada','Data deposizione':'Data de postura',
+      'Covate della stagione':'Ninhadas da época','Nessuna covata registrata.':'Não existem ninhadas registadas.',
+      'Riepilogo della covata':'Resumo da ninhada','Dati generali della covata':'Dados gerais da ninhada',
+      'Uova registrate':'Ovos registados','Pulli registrati':'Crias registadas',
+      'Uova feconde (criterio gestionale)':'Ovos férteis (critério de gestão)',
+      'Anno':'Ano','Anno M':'Ano M','Anno F':'Ano F','Azioni':'Ações',
+      'Anello':'Anilha','Sesso':'Sexo','Padre':'Pai','Madre':'Mãe',
+      'Non registrato':'Não registado','Non indicata':'Não indicada',
+      'Maschio':'Macho','Femmina':'Fêmea','— Maschio —':'— Macho —','— Femmina —':'— Fêmea —',
+      'Gabbia':'Gaiola','Deposizione':'Postura','Mutazione':'Mutação','Stato':'Estado',
+      'Uova':'Ovos','Pulli':'Crias','Salva':'Guardar','Da calcolare':'A calcular',
+      'SVUOTA SCHEDA':'ESVAZIAR FICHA','Per confermare, digita esattamente:':'Para confirmar, escreva exatamente:','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escreva exatamente: ESVAZIAR FICHA',
+      'Anello già registrato: ':'Anilha já registada: ','ATTENZIONE:':'Nota:',
+      'Accoppiata':'Emparelhada','Deceduta':'Falecida','Registrato manualmente':'Registada manualmente',
+      'Registrata manualmente':'Registada manualmente','postura':'ninhada','Postura':'Ninhada',
+      'Data de postura':'Data da postura','Ovos da postura':'Ovos da ninhada',
+      'Email':'E-mail','Password':'Palavra-passe',
+      'Gabbia: ':'Gaiola: ',' · Deposizione: ':' · Postura: ',' · Stato: ':' · Estado: ',
+      'Maschio: ':'Macho: ','Femmina: ':'Fêmea: ',' · Mutazione: ':' · Mutação: ',
+      'Uova: ':'Ovos: ','Pulli: ':'Crias: ','Anno: ':'Ano: '
+    }
+  };
+  for (const code of Object.keys(FINAL_AUDIT_PATCH)) Object.assign(D[code], FINAL_AUDIT_PATCH[code]);
+
+  for (const [code, dict] of Object.entries(D)) {
+    for (const [key, val] of Object.entries(dict)) {
+      if (typeof val !== 'string') continue;
+      if (code === 'en') dict[key] = val
+        .replace(/Relationships between breeders/gi, 'Relationships between breeding birds')
+        .replace(/First breeder/gi, 'First breeding bird')
+        .replace(/Second breeder/gi, 'Second breeding bird')
+        .replace(/Breeder declarations/gi, 'Breeding-bird declarations')
+        .replace(/Removed by breeder/gi, 'Removed by the breeder')
+        .replace(/Breeder RNA/gi, 'Breeding bird RNA');
+      if (code === 'es') dict[key] = val.replace(/\bpolluelos\b/gi, m => m[0] === 'P' ? 'Pichones' : 'pichones').replace(/\bmiraje\b/gi, m => m[0] === 'M' ? 'Ovoscopia' : 'ovoscopia').replace(/\bpuesta\b/gi, m => m[0] === 'P' ? 'Nidada' : 'nidada');
+      if (code === 'de') dict[key] = val.replace(/\bGelegekarte\b/gi, 'Brutkarte').replace(/\bGelege\b/gi, 'Brut').replace(/\bRingjahr\b/gi, 'Beringungsjahr').replace(/Stammb\s*정보/g, 'Stammbauminformationen').replace(/[가-힣\s]*정보[가-힣\s]*/g, 'Stammbauminformationen');
+      if (code === 'pt') dict[key] = val.replace(/\bpostura\b/gi, m => m[0] === 'P' ? 'Ninhada' : 'ninhada');
+    }
+  }
+
+
+
+  Object.assign(D.en, {'Anello già registrato':'Ring number already registered','Anello già registrato: ':'Ring number already registered: '});
+  Object.assign(D.es, {'Anello già registrato':'Anilla ya registrada','Anello già registrato: ':'Anilla ya registrada: '});
+  Object.assign(D.fr, {'Anello già registrato':'Bague déjà enregistrée','Anello già registrato: ':'Bague déjà enregistrée : '});
+  Object.assign(D.de, {'Anello già registrato':'Ringnummer bereits erfasst','Anello già registrato: ':'Ringnummer bereits erfasst: '});
+  Object.assign(D.pt, {'Anello già registrato':'Anilha já registada','Anello già registrato: ':'Anilha já registada: '});
+  Object.assign(D.en, {'Anello: ':'Ring: ','Sesso: ':'Sex: ','Padre: ':'Father: ','Madre: ':'Mother: ','Specie: ':'Species: ','Mutazione: ':'Mutation: '});
+  Object.assign(D.es, {'Anello: ':'Anilla: ','Sesso: ':'Sexo: ','Padre: ':'Padre: ','Madre: ':'Madre: ','Specie: ':'Especie: ','Mutazione: ':'Mutación: '});
+  Object.assign(D.fr, {'Anello: ':'Bague : ','Sesso: ':'Sexe : ','Padre: ':'Père : ','Madre: ':'Mère : ','Specie: ':'Espèce : ','Mutazione: ':'Mutation : '});
+  Object.assign(D.de, {'Anello: ':'Ring: ','Sesso: ':'Geschlecht: ','Padre: ':'Vater: ','Madre: ':'Mutter: ','Specie: ':'Art: ','Mutazione: ':'Mutation: '});
+  Object.assign(D.pt, {'Anello: ':'Anilha: ','Sesso: ':'Sexo: ','Padre: ':'Pai: ','Madre: ':'Mãe: ','Specie: ':'Espécie: ','Mutazione: ':'Mutação: '});
+
+
   Object.assign(D.en, {
-    'SVUOTA COPPIA':'EMPTY PAIR','Per confermare, digita esattamente: SVUOTA COPPIA':'To confirm, type exactly: EMPTY PAIR',
-    'Numero uovo':'Egg number','Anno':'Year','Uovo n. ':'Egg no. ','Salva':'Save','Da calcolare':'To be calculated',
-    'Coppia: ':'Pair: ','Stagione: ':'Season: ','Uova registrate: ':'Eggs recorded: ','; integre: ':'; intact: ',
-    '; rotte: ':'; broken: ','; espulse: ':'; expelled: ','; rimosse: ':'; removed: ',
-    'Gabbia: ':'Cage: ','Non indicata':'Not specified','Deposizione: ':'Laying: ','Stato: ':'Status: ',
-    'Maschio: ':'Male: ','Femmina: ':'Female: ','Mutazione: ':'Mutation: ','Specie: ':'Species: ',
-    'Uova:':'Eggs:','Pulli:':'Chicks:','Non registrato':'Not recorded',
-    'Data del primo uovo':'First egg date','intervallo tra le deposizioni':'interval between eggs',
-    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO will automatically create the rows',
-    'Registra i pulli uno alla volta.':'Register chicks one at a time.',
-    'La procedura non crea alcun backup.':'This procedure does not create a backup.',
-    'Relationships between breeders':'Relationships between breeding birds','First breeder':'First breeding bird',
-    'Second breeder':'Second breeding bird','Breeder declarations':'Breeding-bird declarations',
-    'Removed by breeder':'Removed by the breeder','Breeder RNA':'Breeding-bird RNA',
-    'Anello già registrato: ':'Ring number already registered: ',
-    'Attenzione:':'Note:','WARNING:':'Note:'
+    'Inserisci la data del primo uovo, il numero totale di uova e l’intervallo tra le deposizioni.':'Enter the date of the first egg, the total number of eggs and the interval between laying dates.',
+    'Inserisci la data del primo uovo, il numero totale di uova e l\'intervallo tra le deposizioni.':'Enter the date of the first egg, the total number of eggs and the interval between laying dates.',
+    'ALLEVANDO creerà automaticamente le righe nella tabella sottostante e calcolerà la data di ciascun nuovo uovo.':'ALLEVANDO will automatically create the rows in the table below and calculate the date of each new egg.',
+    'Le uova già registrate non vengono cancellate se riduci il totale e le date modificate manualmente vengono conservate.':'Eggs already recorded are not deleted if you reduce the total, and dates edited manually are preserved.',
+    'Registra i pulli uno alla volta. L’associazione all’uovo di provenienza è facoltativa.':'Register chicks one at a time. Linking each chick to its originating egg is optional.',
+    'Registra i pulli uno alla volta. L\'associazione all\'uovo di provenienza è facoltativa.':'Register chicks one at a time. Linking each chick to its originating egg is optional.',
+    'La data di inanellamento viene calcolata automaticamente dalla data di nascita e dai giorni impostati per questa covata.':'The ringing date is calculated automatically from the hatch date and the number of days set for this clutch.',
+    'Uova registrate: ':'Eggs recorded: ','; integre: ':'; intact: ','; rotte: ':'; broken: ','; schiuse: ':'; hatched: ','; pulli registrati: ':'; chicks recorded: '
   });
   Object.assign(D.es, {
-    'SVUOTA COPPIA':'VACIAR PAREJA','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escribe exactamente: VACIAR PAREJA',
-    'Numero uovo':'Número de huevo','Anno':'Año','Uovo n. ':'Huevo n.º ','Salva':'Guardar','Da calcolare':'Por calcular',
-    'Coppia: ':'Pareja: ','Stagione: ':'Temporada: ','Uova registrate: ':'Huevos registrados: ','; integre: ':'; intactos: ',
-    '; rotte: ':'; rotos: ','; espulse: ':'; expulsados: ','; rimosse: ':'; retirados: ',
-    'Gabbia: ':'Jaula: ','Non indicata':'No indicada','Deposizione: ':'Puesta: ','Stato: ':'Estado: ',
-    'Maschio: ':'Macho: ','Femmina: ':'Hembra: ','Mutazione: ':'Mutación: ','Specie: ':'Especie: ',
-    'Uova:':'Huevos:','Pulli:':'Pichones:','Non registrato':'No registrado',
-    'Data del primo uovo':'Fecha del primer huevo','intervallo tra le deposizioni':'intervalo entre puestas',
-    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO creará automáticamente las filas',
-    'Registra i pulli uno alla volta.':'Registra los pichones uno por uno.',
-    'La procedura non crea alcun backup.':'Este procedimiento no crea ninguna copia de seguridad.',
-    'Empareggiato':'Emparejada','Accoppiata':'Emparejada','Registrato manualmente':'Registrada manualmente',
-    'Data deposizione':'Fecha de puesta','Anno anello':'Año de anillado','Numero anello':'Número de anilla',
-    'Speratura':'Ovoscopia','miraje':'ovoscopia','puesta':'nidada','polluelos':'pichones',
-    'Anello già registrato: ':'Número de anilla ya registrado: '
+    'Inserisci la data del primo uovo, il numero totale di uova e l’intervallo tra le deposizioni.':'Introduce la fecha del primer huevo, el número total de huevos y el intervalo entre puestas.',
+    'Inserisci la data del primo uovo, il numero totale di uova e l\'intervallo tra le deposizioni.':'Introduce la fecha del primer huevo, el número total de huevos y el intervalo entre puestas.',
+    'ALLEVANDO creerà automaticamente le righe nella tabella sottostante e calcolerà la data di ciascun nuovo uovo.':'ALLEVANDO creará automáticamente las filas en la tabla siguiente y calculará la fecha de cada nuevo huevo.',
+    'Le uova già registrate non vengono cancellate se riduci il totale e le date modificate manualmente vengono conservate.':'Los huevos ya registrados no se eliminan si reduces el total y se conservan las fechas modificadas manualmente.',
+    'Registra i pulli uno alla volta. L’associazione all’uovo di provenienza è facoltativa.':'Registra los pichones uno por uno. La asociación con el huevo de origen es opcional.',
+    'Registra i pulli uno alla volta. L\'associazione all\'uovo di provenienza è facoltativa.':'Registra los pichones uno por uno. La asociación con el huevo de origen es opcional.',
+    'La data di inanellamento viene calcolata automaticamente dalla data di nascita e dai giorni impostati per questa covata.':'La fecha de anillado se calcula automáticamente a partir de la fecha de nacimiento y los días configurados para esta nidada.',
+    'Uova registrate: ':'Huevos registrados: ','; integre: ':'; intactos: ','; rotte: ':'; rotos: ','; schiuse: ':'; eclosionados: ','; pulli registrati: ':'; pichones registrados: '
   });
   Object.assign(D.fr, {
-    'SVUOTA COPPIA':'VIDER LE COUPLE','Per confermare, digita esattamente: SVUOTA COPPIA':'Pour confirmer, saisissez exactement : VIDER LE COUPLE',
-    'Numero uovo':'Numéro de l’œuf','Anno':'Année','Uovo n. ':'Œuf n° ','Salva':'Enregistrer','Da calcolare':'À calculer',
-    'Coppia: ':'Couple : ','Stagione: ':'Saison : ','Uova registrate: ':'Œufs enregistrés : ','; integre: ':' ; intacts : ',
-    '; rotte: ':' ; cassés : ','; espulse: ':' ; expulsés : ','; rimosse: ':' ; retirés : ',
-    'Gabbia: ':'Cage : ','Non indicata':'Non indiquée','Deposizione: ':'Ponte : ','Stato: ':'Statut : ',
-    'Maschio: ':'Mâle : ','Femmina: ':'Femelle : ','Mutazione: ':'Mutation : ','Specie: ':'Espèce : ',
-    'Uova:':'Œufs :','Pulli:':'Oisillons :','Non registrato':'Non enregistré',
-    'Data del primo uovo':'Date du premier œuf','intervallo tra le deposizioni':'intervalle entre les pontes',
-    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO créera automatiquement les lignes',
-    'Registra i pulli uno alla volta.':'Enregistrez les oisillons un par un.',
-    'La procedura non crea alcun backup.':'Cette procédure ne crée aucune sauvegarde.',
-    'Apparié':'Appariée','Décédé':'Décédée','Enregistré manuellement':'Enregistrée manuellement',
-    'Anno anello':'Année de baguage','Numero anello':'Numéro de bague','Madre':'Mère','Non presente':'Absente',
-    'Anello già registrato: ':'Numéro de bague déjà enregistré : '
+    'Inserisci la data del primo uovo, il numero totale di uova e l’intervallo tra le deposizioni.':'Saisissez la date du premier œuf, le nombre total d’œufs et l’intervalle entre les pontes.',
+    'Inserisci la data del primo uovo, il numero totale di uova e l\'intervallo tra le deposizioni.':'Saisissez la date du premier œuf, le nombre total d’œufs et l’intervalle entre les pontes.',
+    'ALLEVANDO creerà automaticamente le righe nella tabella sottostante e calcolerà la data di ciascun nuovo uovo.':'ALLEVANDO créera automatiquement les lignes dans le tableau ci-dessous et calculera la date de chaque nouvel œuf.',
+    'Le uova già registrate non vengono cancellate se riduci il totale e le date modificate manualmente vengono conservate.':'Les œufs déjà enregistrés ne sont pas supprimés si vous réduisez le total, et les dates modifiées manuellement sont conservées.',
+    'Registra i pulli uno alla volta. L’associazione all’uovo di provenienza è facoltativa.':'Enregistrez les oisillons un par un. L’association à l’œuf d’origine est facultative.',
+    'Registra i pulli uno alla volta. L\'associazione all\'uovo di provenienza è facoltativa.':'Enregistrez les oisillons un par un. L’association à l’œuf d’origine est facultative.',
+    'La data di inanellamento viene calcolata automaticamente dalla data di nascita e dai giorni impostati per questa covata.':'La date de baguage est calculée automatiquement à partir de la date de naissance et du nombre de jours défini pour cette couvée.',
+    'Uova registrate: ':'Œufs enregistrés : ','; integre: ':'; intacts : ','; rotte: ':'; cassés : ','; schiuse: ':'; éclos : ','; pulli registrati: ':'; oisillons enregistrés : '
   });
   Object.assign(D.de, {
-    'SVUOTA COPPIA':'PAARKARTE LEEREN','Per confermare, digita esattamente: SVUOTA COPPIA':'Zur Bestätigung genau eingeben: PAARKARTE LEEREN',
-    'Numero uovo':'Eiernummer','Anno':'Jahr','Uovo n. ':'Ei Nr. ','Salva':'Speichern','Da calcolare':'Wird berechnet',
-    'Coppia: ':'Paar: ','Stagione: ':'Saison: ','Uova registrate: ':'Erfasste Eier: ','; integre: ':'; intakt: ',
-    '; rotte: ':'; beschädigt: ','; espulse: ':'; ausgestoßen: ','; rimosse: ':'; entfernt: ',
-    'Gabbia: ':'Käfig: ','Non indicata':'Nicht angegeben','Deposizione: ':'Legezeit: ','Stato: ':'Status: ',
-    'Maschio: ':'Männchen: ','Femmina: ':'Weibchen: ','Mutazione: ':'Mutation: ','Specie: ':'Art: ',
-    'Uova:':'Eier:','Pulli:':'Jungvögel:','Non registrato':'Nicht erfasst',
-    'Data del primo uovo':'Datum des ersten Eis','intervallo tra le deposizioni':'Abstand zwischen den Eiablagen',
-    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO erstellt die Zeilen automatisch',
-    'Registra i pulli uno alla volta.':'Erfassen Sie die Jungvögel einzeln.',
-    'La procedura non crea alcun backup.':'Dieser Vorgang erstellt keine Sicherung.',
-    'Gelege':'Brut','Gelegekarte':'Brutkarte','Ringjahr':'Beringungsjahr','DATENSATZ LEEREN':'KARTEIKARTE LEEREN',
-    'Stammb 정보를':'Stammbauminformationen','Stammb 정보를':'Stammbauminformationen',
-    'Anello già registrato: ':'Ringnummer bereits registriert: ',
-    'Attenzione:':'Hinweis:'
+    'Inserisci la data del primo uovo, il numero totale di uova e l’intervallo tra le deposizioni.':'Geben Sie das Datum des ersten Eis, die Gesamtzahl der Eier und den Legeabstand ein.',
+    'Inserisci la data del primo uovo, il numero totale di uova e l\'intervallo tra le deposizioni.':'Geben Sie das Datum des ersten Eis, die Gesamtzahl der Eier und den Legeabstand ein.',
+    'ALLEVANDO creerà automaticamente le righe nella tabella sottostante e calcolerà la data di ciascun nuovo uovo.':'ALLEVANDO erstellt automatisch die Zeilen in der folgenden Tabelle und berechnet das Datum jedes weiteren Eis.',
+    'Le uova già registrate non vengono cancellate se riduci il totale e le date modificate manualmente vengono conservate.':'Bereits erfasste Eier werden beim Verringern der Gesamtzahl nicht gelöscht; manuell geänderte Daten bleiben erhalten.',
+    'Registra i pulli uno alla volta. L’associazione all’uovo di provenienza è facoltativa.':'Erfassen Sie die Jungvögel einzeln. Die Zuordnung zum Herkunftsei ist optional.',
+    'Registra i pulli uno alla volta. L\'associazione all\'uovo di provenienza è facoltativa.':'Erfassen Sie die Jungvögel einzeln. Die Zuordnung zum Herkunftsei ist optional.',
+    'La data di inanellamento viene calcolata automaticamente dalla data di nascita e dai giorni impostati per questa covata.':'Das Beringungsdatum wird anhand des Schlupfdatums und der für diese Brut festgelegten Tage automatisch berechnet.',
+    'Uova registrate: ':'Erfasste Eier: ','; integre: ':'; intakt: ','; rotte: ':'; beschädigt: ','; schiuse: ':'; geschlüpft: ','; pulli registrati: ':'; Jungvögel erfasst: '
   });
   Object.assign(D.pt, {
-    'SVUOTA COPPIA':'ESVAZIAR CASAL','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escreva exatamente: ESVAZIAR CASAL',
-    'Numero uovo':'Número do ovo','Anno':'Ano','Uovo n. ':'Ovo n.º ','Salva':'Guardar','Da calcolare':'A calcular',
-    'Coppia: ':'Casal: ','Stagione: ':'Época: ','Uova registrate: ':'Ovos registados: ','; integre: ':'; intactos: ',
-    '; rotte: ':'; partidos: ','; espulse: ':'; expulsos: ','; rimosse: ':'; removidos: ',
-    'Gabbia: ':'Gaiola: ','Non indicata':'Não indicada','Deposizione: ':'Postura: ','Stato: ':'Estado: ',
-    'Maschio: ':'Macho: ','Femmina: ':'Fêmea: ','Mutazione: ':'Mutação: ','Specie: ':'Espécie: ',
-    'Uova:':'Ovos:','Pulli:':'Crias:','Non registrato':'Não registado',
-    'Data del primo uovo':'Data do primeiro ovo','intervallo tra le deposizioni':'intervalo entre as posturas',
-    'ALLEVANDO creerà automaticamente le righe':'A ALLEVANDO criará automaticamente as linhas',
-    'Registra i pulli uno alla volta.':'Registe as crias uma de cada vez.',
-    'La procedura non crea alcun backup.':'Este procedimento não cria qualquer cópia de segurança.',
-    'postura':'ninhada','Data deposizione':'Data de postura','Data svezzamento':'Data de independência',
-    'Acasalato':'Emparelhado','Deceduto':'Falecida','Registrato manualmente':'Registada manualmente',
-    'Anello già registrato: ':'Número de anilha já registado: '
+    'Inserisci la data del primo uovo, il numero totale di uova e l’intervallo tra le deposizioni.':'Introduza a data do primeiro ovo, o número total de ovos e o intervalo entre posturas.',
+    'Inserisci la data del primo uovo, il numero totale di uova e l\'intervallo tra le deposizioni.':'Introduza a data do primeiro ovo, o número total de ovos e o intervalo entre posturas.',
+    'ALLEVANDO creerà automaticamente le righe nella tabella sottostante e calcolerà la data di ciascun nuovo uovo.':'A ALLEVANDO criará automaticamente as linhas na tabela abaixo e calculará a data de cada novo ovo.',
+    'Le uova già registrate non vengono cancellate se riduci il totale e le date modificate manualmente vengono conservate.':'Os ovos já registados não são eliminados se reduzir o total, e as datas alteradas manualmente são mantidas.',
+    'Registra i pulli uno alla volta. L’associazione all’uovo di provenienza è facoltativa.':'Registe as crias uma de cada vez. A associação ao ovo de origem é opcional.',
+    'Registra i pulli uno alla volta. L\'associazione all\'uovo di provenienza è facoltativa.':'Registe as crias uma de cada vez. A associação ao ovo de origem é opcional.',
+    'La data di inanellamento viene calcolata automaticamente dalla data di nascita e dai giorni impostati per questa covata.':'A data de anilhagem é calculada automaticamente a partir da data de nascimento e dos dias definidos para esta ninhada.',
+    'Uova registrate: ':'Ovos registados: ','; integre: ':'; intactos: ','; rotte: ':'; partidos: ','; schiuse: ':'; eclodidos: ','; pulli registrati: ':'; crias registadas: '
   });
+
 
   const originalTitle = document.title;
   const descriptionMeta = document.querySelector('meta[name="description"]');
@@ -652,6 +763,94 @@
     if (match) return match[1] + ' ' + (language === 'en' ? 'birds' : language === 'es' ? 'aves' : language === 'fr' ? 'oiseaux' : language === 'de' ? 'Vögel' : language === 'pt' ? 'aves' : 'soggetti');
     match = String(value).match(/^(\d+) coppie$/);
     if (match) return match[1] + ' ' + (language === 'en' ? 'pairs' : language === 'es' ? 'parejas' : language === 'fr' ? 'couples' : language === 'de' ? 'Paare' : language === 'pt' ? 'casais' : 'coppie');
+    // Translate the complete duplicate-ring genealogy warning and preserve the count.
+    const duplicateWarning = String(value).match(/^Attenzione: nell'archivio risultano (\d+) soggetti con questo stesso anello\. La ricerca è stata interrotta per evitare di associare la genealogia al soggetto sbagliato\.$/);
+    if (duplicateWarning) {
+      const n = duplicateWarning[1];
+      const messages = {
+        en: 'Warning: '+n+' birds in the archive have this same ring number. The search was stopped to avoid linking the wrong bird’s genealogy.',
+        es: 'Atención: hay '+n+' aves en el archivo con este mismo número de anilla. La búsqueda se ha detenido para evitar asociar la genealogía al ave equivocada.',
+        fr: 'Attention : '+n+' oiseaux de l’archive portent ce même numéro de bague. La recherche a été interrompue afin d’éviter d’associer la généalogie au mauvais oiseau.',
+        de: 'Hinweis: '+n+' Vögel im Archiv haben dieselbe Ringnummer. Die Suche wurde abgebrochen, damit der Stammbaum nicht dem falschen Vogel zugeordnet wird.',
+        pt: 'Atenção: '+n+' aves do registo têm este mesmo número de anilha. A pesquisa foi interrompida para evitar associar a genealogia à ave errada.'
+      };
+      return messages[language] || value;
+    }
+    // Translate the complete egg-condition aggregate, preserving only numeric values.
+    const eggAggregate = String(value).match(/^Uova feconde calcolate dagli esiti individuali\.\s+Uova registrate: (\d+);\s*integre: (\d+);\s*rotte: (\d+);\s*espulse: (\d+);\s*rimosse: (\d+)\.$/);
+    if (eggAggregate) {
+      const n = eggAggregate.slice(1);
+      const labels = {
+        en: 'Fertile eggs calculated from individual outcomes. Eggs recorded: '+n[0]+'; intact: '+n[1]+'; broken: '+n[2]+'; expelled: '+n[3]+'; removed: '+n[4]+'.',
+        es: 'Huevos fértiles calculados a partir de los resultados individuales. Huevos registrados: '+n[0]+'; intactos: '+n[1]+'; rotos: '+n[2]+'; expulsados: '+n[3]+'; retirados: '+n[4]+'.',
+        fr: 'Œufs fécondés calculés à partir des résultats individuels. Œufs enregistrés : '+n[0]+' ; intacts : '+n[1]+' ; cassés : '+n[2]+' ; expulsés : '+n[3]+' ; retirés : '+n[4]+'.',
+        de: 'Befruchtete Eier anhand der einzelnen Ergebnisse berechnet. Erfasste Eier: '+n[0]+'; intakt: '+n[1]+'; beschädigt: '+n[2]+'; aus dem Nest geworfen: '+n[3]+'; entfernt: '+n[4]+'.',
+        pt: 'Ovos férteis calculados com base nos resultados individuais. Ovos registados: '+n[0]+'; intactos: '+n[1]+'; partidos: '+n[2]+'; expulsos: '+n[3]+'; removidos: '+n[4]+'.'
+      };
+      return labels[language] || value;
+    }
+    // Translate dynamic clutch-card and chick summary strings without translating breeder-entered values.
+    const templates = {
+      en: [
+        [/^Gabbia: (.*?) · Deposizione: (.*?) · Stato: (.*)$/,'Cage: $1 · Laying date: $2 · Status: $3'],
+        [/^Maschio: (.*?) · Mutazione: (.*)$/,'Male: $1 · Mutation: $2'],
+        [/^Femmina: (.*?) · Mutazione: (.*)$/,'Female: $1 · Mutation: $2'],
+        [/^Uova: (.*)$/,'Eggs: $1'],[/^Pulli: (.*)$/,'Chicks: $1']
+      ],
+      es: [
+        [/^Gabbia: (.*?) · Deposizione: (.*?) · Stato: (.*)$/,'Jaula: $1 · Puesta: $2 · Estado: $3'],
+        [/^Maschio: (.*?) · Mutazione: (.*)$/,'Macho: $1 · Mutación: $2'],
+        [/^Femmina: (.*?) · Mutazione: (.*)$/,'Hembra: $1 · Mutación: $2'],
+        [/^Uova: (.*)$/,'Huevos: $1'],[/^Pulli: (.*)$/,'Pichones: $1']
+      ],
+      fr: [
+        [/^Gabbia: (.*?) · Deposizione: (.*?) · Stato: (.*)$/,'Cage : $1 · Ponte : $2 · État : $3'],
+        [/^Maschio: (.*?) · Mutazione: (.*)$/,'Mâle : $1 · Mutation : $2'],
+        [/^Femmina: (.*?) · Mutazione: (.*)$/,'Femelle : $1 · Mutation : $2'],
+        [/^Uova: (.*)$/,'Œufs : $1'],[/^Pulli: (.*)$/,'Oisillons : $1']
+      ],
+      de: [
+        [/^Gabbia: (.*?) · Deposizione: (.*?) · Stato: (.*)$/,'Käfig: $1 · Legetermin: $2 · Status: $3'],
+        [/^Maschio: (.*?) · Mutazione: (.*)$/,'Männchen: $1 · Mutation: $2'],
+        [/^Femmina: (.*?) · Mutazione: (.*)$/,'Weibchen: $1 · Mutation: $2'],
+        [/^Uova: (.*)$/,'Eier: $1'],[/^Pulli: (.*)$/,'Jungvögel: $1']
+      ],
+      pt: [
+        [/^Gabbia: (.*?) · Deposizione: (.*?) · Stato: (.*)$/,'Gaiola: $1 · Postura: $2 · Estado: $3'],
+        [/^Maschio: (.*?) · Mutazione: (.*)$/,'Macho: $1 · Mutação: $2'],
+        [/^Femmina: (.*?) · Mutazione: (.*)$/,'Fêmea: $1 · Mutação: $2'],
+        [/^Uova: (.*)$/,'Ovos: $1'],[/^Pulli: (.*)$/,'Crias: $1']
+      ]
+    };
+    for (const [pattern, replacement] of (templates[language] || [])) {
+      if (pattern.test(String(value))) {
+        return String(value).replace(pattern, (...args) => replacement.replace(/\$(\d)/g, (_, index) => {
+          const captured = args[Number(index)];
+          const dictionary = D[language] || {};
+          return Object.prototype.hasOwnProperty.call(dictionary, captured) ? dictionary[captured] : captured;
+        }));
+      }
+    }
+    const fieldFallback = String(value).match(/^(Anello|Sesso|Padre|Madre|Specie|Mutazione): (Non registrato|Non indicata|Non indicato)$/);
+    if (fieldFallback) {
+      const dictionary = D[language] || {};
+      const fieldLabels = {
+        en:{Anello:'Ring',Sesso:'Sex',Padre:'Father',Madre:'Mother',Specie:'Species',Mutazione:'Mutation'},
+        es:{Anello:'Anilla',Sesso:'Sexo',Padre:'Padre',Madre:'Madre',Specie:'Especie',Mutazione:'Mutación'},
+        fr:{Anello:'Bague',Sesso:'Sexe',Padre:'Père',Madre:'Mère',Specie:'Espèce',Mutazione:'Mutation'},
+        de:{Anello:'Ring',Sesso:'Geschlecht',Padre:'Vater',Madre:'Mutter',Specie:'Art',Mutazione:'Mutation'},
+        pt:{Anello:'Anilha',Sesso:'Sexo',Padre:'Pai',Madre:'Mãe',Specie:'Espécie',Mutazione:'Mutação'}
+      };
+      const missing = fieldFallback[2] === 'Non indicata' ? 'Non indicata' : fieldFallback[2] === 'Non indicato' ? 'Non indicato' : 'Non registrato';
+      const missingTranslations = {
+        en:{'Non registrato':'Not recorded','Non indicata':'Not specified','Non indicato':'Not specified'},
+        es:{'Non registrato':'No registrado','Non indicata':'No indicada','Non indicato':'No indicado'},
+        fr:{'Non registrato':'Non enregistré','Non indicata':'Non indiquée','Non indicato':'Non indiqué'},
+        de:{'Non registrato':'Nicht erfasst','Non indicata':'Nicht angegeben','Non indicato':'Nicht angegeben'},
+        pt:{'Non registrato':'Não registado','Non indicata':'Não indicada','Non indicato':'Não indicado'}
+      };
+      return (fieldLabels[language]?.[fieldFallback[1]] || fieldFallback[1])+': '+(missingTranslations[language]?.[missing] || missing);
+    }
     // Translate known message prefixes while preserving dynamic values appended by the app.
     const prefixes = Object.keys(dictionary).filter(key => key.length > 2 && /[\s:：]$/.test(key) && value.startsWith(key));
     if (prefixes.length) {
@@ -716,16 +915,6 @@
     const select = wrap.querySelector('select');
     select.value = language;
     select.addEventListener('change', () => setLanguage(select.value));
-    window.addEventListener('pageshow', () => {
-      const stored = localStorage.getItem(STORAGE_KEY) || 'it';
-      if (LANGS.includes(stored) && stored !== language) setLanguage(stored);
-      else select.value = language;
-    });
-    window.addEventListener('popstate', () => {
-      const stored = localStorage.getItem(STORAGE_KEY) || 'it';
-      if (LANGS.includes(stored) && stored !== language) setLanguage(stored);
-      else select.value = language;
-    });
   }
   function init() {
     document.documentElement.lang = language;
@@ -744,6 +933,22 @@
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
   }
-  window.ALLEVANDO_I18N = { get language() { return language; }, t: translate, setLanguage, languages: LANGS.slice() };
+  const CONFIRMATION_PHRASES = {
+    it: 'SVUOTA SCHEDA', en: 'CLEAR RECORD', es: 'VACIAR FICHA',
+    fr: 'VIDER LA FICHE', de: 'KARTEIKARTE LEEREN', pt: 'ESVAZIAR FICHA'
+  };
+  function confirmationPhrase() { return CONFIRMATION_PHRASES[language] || CONFIRMATION_PHRASES.it; }
+  function syncLanguageFromStorage() {
+    const stored = localStorage.getItem(STORAGE_KEY) || 'it';
+    if (LANGS.includes(stored) && stored !== language) setLanguage(stored);
+    else {
+      document.documentElement.lang = language;
+      const select = document.getElementById('allevando-language-select');
+      if (select) select.value = language;
+    }
+  }
+  window.addEventListener('popstate', syncLanguageFromStorage);
+  window.addEventListener('pageshow', syncLanguageFromStorage);
+  window.ALLEVANDO_I18N = { get language() { return language; }, t: translate, setLanguage, confirmationPhrase, languages: LANGS.slice() };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true }); else init();
 })();
