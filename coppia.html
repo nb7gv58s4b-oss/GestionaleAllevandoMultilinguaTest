@@ -464,6 +464,7 @@ let richiestaAnalisiParentela=0;
 // FUNZIONI GENERALI
 // --------------------------------------------------
 
+function testoConfermaTradotto(testo){return window.ALLEVANDO_I18N?.t?.(String(testo))||String(testo);}
 function message(id,text,cls=""){
 $(id).textContent=text;
 $(id).className=cls;
@@ -776,7 +777,7 @@ $("genealogyForm").scrollIntoView({behavior:"smooth",block:"center"});
 
 async function eliminaDichiarazioneParentela(id){
 if(!id)return;
-if(!confirm("Confermi l'eliminazione definitiva di questa dichiarazione di parentela?"))return;
+if(!confirm(testoConfermaTradotto("Confermi l'eliminazione definitiva di questa dichiarazione di parentela?")))return;
 
 message("genealogyMessage","Eliminazione della dichiarazione in corso...");
 
