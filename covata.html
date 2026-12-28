@@ -1569,10 +1569,23 @@ $("covataForm").addEventListener("submit",async e=>{
 
 /* SVUOTA SCHEDA: CONFERMA, RI-AUTENTICAZIONE E RPC */
 
+function getEmptyPairPhrase(){
+ return window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t("SVUOTA COPPIA") : "SVUOTA COPPIA";
+}
+function refreshEmptyPairConfirmation(){
+ const phrase=getEmptyPairPhrase();
+ const label=document.querySelector('label[for="emptyConfirmation"]');
+ if(label) label.textContent=(window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t("Per confermare, digita esattamente: SVUOTA COPPIA") : "Per confermare, digita esattamente: SVUOTA COPPIA");
+ const input=$("emptyConfirmation");
+ if(input) input.placeholder=phrase;
+ if(input) $("emptySheetButton").disabled=input.value!==phrase||!conteggiSvuotamentoCaricati;
+}
+window.addEventListener("allevando:languagechange",refreshEmptyPairConfirmation);
+refreshEmptyPairConfirmation();
 $("emptyConfirmation").addEventListener("input",()=>{
  const conferma=$("emptyConfirmation").value;
  $("emptySheetButton").disabled=
-  conferma!=="SVUOTA COPPIA"||
+  conferma!==getEmptyPairPhrase()||
   !conteggiSvuotamentoCaricati;
 });
 
@@ -1598,8 +1611,8 @@ $("emptySheetForm").addEventListener("submit",async e=>{
   return;
  }
 
- if(confirmation!=="SVUOTA COPPIA"){
-  message("emptySheetMessage","La frase di conferma non è corretta. Scrivi esattamente SVUOTA COPPIA.","error");
+ if(confirmation!==getEmptyPairPhrase()){
+  message("emptySheetMessage","La frase di conferma non è corretta. Scrivi esattamente "+getEmptyPairPhrase()+ ".","error");
   return;
  }
 
@@ -1688,7 +1701,7 @@ $("emptySheetForm").addEventListener("submit",async e=>{
 
   $("emptyPassword").value="";
   button.disabled=!conteggiSvuotamentoCaricati||
-   $("emptyConfirmation").value!=="SVUOTA COPPIA";
+   $("emptyConfirmation").value!==getEmptyPairPhrase();
  }
 });
 
