@@ -1931,7 +1931,7 @@ function dashboardPdfTabella(doc, intestazioni, righe, y, opzioni = {}) {
         "Note", "Covate", "Uova", "Pulli", "Soggetti", "Maschio", "Femmina",
         "Specie", "Sesso", "Data nascita", "Data inanellamento", "Data svezzamento",
         "Uovo di provenienza", "Provenienza", "Mutazione", "Esito", "Numero",
-        "Indicatore", "Valore", "Coppie con stagione registrata", "Stagioni/coppie", "Covate registrate",
+        "Indicatore", "Valore", "Anno", "Uova registrate", "Pulli registrati", "Uova feconde (criterio gestionale)", "Anno padre", "Anno madre", "Coppie con stagione registrata", "Stagioni/coppie", "Covate registrate",
         "Uova non feconde", "Uova schiuse", "Uova non schiuse", "Uova da verificare", "Pulli morti nell'uovo",
         "Pulli svezzati", "Pulli trasferiti", "Pulli collegati a riproduttore in archivio", "Riproduttori/antenati in genealogia",
         "Uova della covata", "Pulli della covata", "N. uovo", "Esito speratura", "Gabbia non indicata",
