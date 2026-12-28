@@ -433,6 +433,21 @@ const params=new URLSearchParams(location.search);
 const codiceTag=params.get("tag");
 const $=id=>document.getElementById(id);
 
+function fraseConfermaSvuotamento(){
+ return window.ALLEVANDO_I18N?.confirmationPhrase?.() || "SVUOTA SCHEDA";
+}
+function aggiornaInterfacciaConfermaSvuotamento(){
+ const input=$("emptyConfirmation");
+ const label=document.querySelector('label[for="emptyConfirmation"]');
+ if(!input) return;
+ const istruzione=window.ALLEVANDO_I18N?.t?.("Per confermare, digita esattamente:") || "Per confermare, digita esattamente:";
+ if(label) label.textContent=istruzione+" "+fraseConfermaSvuotamento();
+ input.placeholder=fraseConfermaSvuotamento();
+}
+window.addEventListener("allevando:languagechange",aggiornaInterfacciaConfermaSvuotamento);
+document.addEventListener("DOMContentLoaded",aggiornaInterfacciaConfermaSvuotamento);
+
+
 let coppia=null;
 let stagioni=[];
 let stagioneSelezionata=null;
@@ -1050,7 +1065,7 @@ const coefficiente=Number(riepilogo.coefficiente_parziale_percentuale||0);
 const risultato=document.createElement("div");
 const coeff=document.createElement("p");
 coeff.className="consanguinityCoefficient";
-coeff.textContent=(incompleta?"Coefficiente sui dati registrati: ":"Coefficiente di consanguineità: ")+coefficiente.toFixed(6).replace(".",window.ALLEVANDO_I18N?.language==="it"?",":".")+"%";
+coeff.textContent=(incompleta?"Coefficiente sui dati registrati: ":"Coefficiente di consanguineità: ")+new Intl.NumberFormat(({it:"it-IT",en:"en-GB",es:"es-ES",fr:"fr-FR",de:"de-DE",pt:"pt-PT"})[window.ALLEVANDO_I18N?.language||"it"]||"it-IT",{minimumFractionDigits:6,maximumFractionDigits:6}).format(coefficiente)+"%";
 risultato.appendChild(coeff);
 
 if(antenatiComuni.length){
@@ -1069,7 +1084,7 @@ const th=document.createElement("th");th.textContent=testo;intestazione.appendCh
 tabella.appendChild(intestazione);
 
 antenatiComuni.forEach(a=>{
-aggiungiRigaConsanguineita(tabella,[a.antenato_anello||"Non indicato",a.generazioni_dal_maschio,a.generazioni_dalla_femmina,Number(a.contributo_percentuale||0).toFixed(6).replace(".",window.ALLEVANDO_I18N?.language==="it"?",":".")+"%"]);
+aggiungiRigaConsanguineita(tabella,[a.antenato_anello||"Non indicato",a.generazioni_dal_maschio,a.generazioni_dalla_femmina,new Intl.NumberFormat(({it:"it-IT",en:"en-GB",es:"es-ES",fr:"fr-FR",de:"de-DE",pt:"pt-PT"})[window.ALLEVANDO_I18N?.language||"it"]||"it-IT",{minimumFractionDigits:6,maximumFractionDigits:6}).format(Number(a.contributo_percentuale||0))+"%"]);
 /* I percorsi tecnici del database non vengono mostrati: le distanze
    nelle colonne sopra sono più semplici da leggere. */
 });
@@ -1546,17 +1561,7 @@ if(!coppia||!codiceTag){message("emptySheetMessage","Impossibile identificare la
 const password=$("emptyPassword").value;
 const conferma=$("emptyConfirmation").value;
 if(!password){message("emptySheetMessage","Inserisci la password del tuo account.","error");return}
-function getEmptyPairPhrase(){return window.ALLEVANDO_I18N?window.ALLEVANDO_I18N.t("SVUOTA COPPIA"):"SVUOTA COPPIA"}
-function refreshEmptyPairConfirmation(){
- const phrase=getEmptyPairPhrase();
- const label=document.querySelector('label[for="emptyConfirmation"]');
- if(label) label.textContent=window.ALLEVANDO_I18N?window.ALLEVANDO_I18N.t("Per confermare, digita esattamente: SVUOTA COPPIA"):"Per confermare, digita esattamente: SVUOTA COPPIA";
- const input=$("emptyConfirmation"); if(input) input.placeholder=phrase;
- if(input) $("emptySheetButton").disabled=input.value!==phrase;
-}
-window.addEventListener("allevando:languagechange",refreshEmptyPairConfirmation);
-refreshEmptyPairConfirmation();
-if(conferma!==getEmptyPairPhrase()){message("emptySheetMessage","La frase di conferma non è corretta. Per confermare, digita esattamente: "+getEmptyPairPhrase()+".","error");return}
+if(conferma!==fraseConfermaSvuotamento()){message("emptySheetMessage","La frase di conferma non è corretta. Per confermare, digita esattamente: "+fraseConfermaSvuotamento()+".","error");return}
 
 const button=$("emptySheetButton");
 button.disabled=true;
