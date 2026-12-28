@@ -550,6 +550,93 @@
   Object.assign(D.de, {'Nessuna covata registrata per questa stagione.':'Für diese Saison sind keine Bruten erfasst.','Accoppiata':'Verpaart','Ceduta':'Abgegeben','Deceduta':'Verstorben','programmata':'geplant','in corso':'im Gange','in cova':'in Brut','conclusa':'abgeschlossen'});
   Object.assign(D.pt, {'Nessuna covata registrata per questa stagione.':'Não existem ninhadas registadas para esta época.','Accoppiata':'Acasalada','Ceduta':'Cedida','Deceduta':'Falecida','programmata':'programada','in corso':'em curso','in cova':'em incubação','conclusa':'concluída'});
 
+
+  // Secondo giro: copertura dei testi dinamici della scheda covata, delle card e del PDF.
+  Object.assign(D.en, {
+    'SVUOTA COPPIA':'EMPTY PAIR','Per confermare, digita esattamente: SVUOTA COPPIA':'To confirm, type exactly: EMPTY PAIR',
+    'Numero uovo':'Egg number','Anno':'Year','Uovo n. ':'Egg no. ','Salva':'Save','Da calcolare':'To be calculated',
+    'Coppia: ':'Pair: ','Stagione: ':'Season: ','Uova registrate: ':'Eggs recorded: ','; integre: ':'; intact: ',
+    '; rotte: ':'; broken: ','; espulse: ':'; expelled: ','; rimosse: ':'; removed: ',
+    'Gabbia: ':'Cage: ','Non indicata':'Not specified','Deposizione: ':'Laying: ','Stato: ':'Status: ',
+    'Maschio: ':'Male: ','Femmina: ':'Female: ','Mutazione: ':'Mutation: ','Specie: ':'Species: ',
+    'Uova:':'Eggs:','Pulli:':'Chicks:','Non registrato':'Not recorded',
+    'Data del primo uovo':'First egg date','intervallo tra le deposizioni':'interval between eggs',
+    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO will automatically create the rows',
+    'Registra i pulli uno alla volta.':'Register chicks one at a time.',
+    'La procedura non crea alcun backup.':'This procedure does not create a backup.',
+    'Relationships between breeders':'Relationships between breeding birds','First breeder':'First breeding bird',
+    'Second breeder':'Second breeding bird','Breeder declarations':'Breeding-bird declarations',
+    'Removed by breeder':'Removed by the breeder','Breeder RNA':'Breeding-bird RNA',
+    'Anello già registrato: ':'Ring number already registered: ',
+    'Attenzione:':'Note:','WARNING:':'Note:'
+  });
+  Object.assign(D.es, {
+    'SVUOTA COPPIA':'VACIAR PAREJA','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escribe exactamente: VACIAR PAREJA',
+    'Numero uovo':'Número de huevo','Anno':'Año','Uovo n. ':'Huevo n.º ','Salva':'Guardar','Da calcolare':'Por calcular',
+    'Coppia: ':'Pareja: ','Stagione: ':'Temporada: ','Uova registrate: ':'Huevos registrados: ','; integre: ':'; intactos: ',
+    '; rotte: ':'; rotos: ','; espulse: ':'; expulsados: ','; rimosse: ':'; retirados: ',
+    'Gabbia: ':'Jaula: ','Non indicata':'No indicada','Deposizione: ':'Puesta: ','Stato: ':'Estado: ',
+    'Maschio: ':'Macho: ','Femmina: ':'Hembra: ','Mutazione: ':'Mutación: ','Specie: ':'Especie: ',
+    'Uova:':'Huevos:','Pulli:':'Pichones:','Non registrato':'No registrado',
+    'Data del primo uovo':'Fecha del primer huevo','intervallo tra le deposizioni':'intervalo entre puestas',
+    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO creará automáticamente las filas',
+    'Registra i pulli uno alla volta.':'Registra los pichones uno por uno.',
+    'La procedura non crea alcun backup.':'Este procedimiento no crea ninguna copia de seguridad.',
+    'Empareggiato':'Emparejada','Accoppiata':'Emparejada','Registrato manualmente':'Registrada manualmente',
+    'Data deposizione':'Fecha de puesta','Anno anello':'Año de anillado','Numero anello':'Número de anilla',
+    'Speratura':'Ovoscopia','miraje':'ovoscopia','puesta':'nidada','polluelos':'pichones',
+    'Anello già registrato: ':'Número de anilla ya registrado: '
+  });
+  Object.assign(D.fr, {
+    'SVUOTA COPPIA':'VIDER LE COUPLE','Per confermare, digita esattamente: SVUOTA COPPIA':'Pour confirmer, saisissez exactement : VIDER LE COUPLE',
+    'Numero uovo':'Numéro de l’œuf','Anno':'Année','Uovo n. ':'Œuf n° ','Salva':'Enregistrer','Da calcolare':'À calculer',
+    'Coppia: ':'Couple : ','Stagione: ':'Saison : ','Uova registrate: ':'Œufs enregistrés : ','; integre: ':' ; intacts : ',
+    '; rotte: ':' ; cassés : ','; espulse: ':' ; expulsés : ','; rimosse: ':' ; retirés : ',
+    'Gabbia: ':'Cage : ','Non indicata':'Non indiquée','Deposizione: ':'Ponte : ','Stato: ':'Statut : ',
+    'Maschio: ':'Mâle : ','Femmina: ':'Femelle : ','Mutazione: ':'Mutation : ','Specie: ':'Espèce : ',
+    'Uova:':'Œufs :','Pulli:':'Oisillons :','Non registrato':'Non enregistré',
+    'Data del primo uovo':'Date du premier œuf','intervallo tra le deposizioni':'intervalle entre les pontes',
+    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO créera automatiquement les lignes',
+    'Registra i pulli uno alla volta.':'Enregistrez les oisillons un par un.',
+    'La procedura non crea alcun backup.':'Cette procédure ne crée aucune sauvegarde.',
+    'Apparié':'Appariée','Décédé':'Décédée','Enregistré manuellement':'Enregistrée manuellement',
+    'Anno anello':'Année de baguage','Numero anello':'Numéro de bague','Madre':'Mère','Non presente':'Absente',
+    'Anello già registrato: ':'Numéro de bague déjà enregistré : '
+  });
+  Object.assign(D.de, {
+    'SVUOTA COPPIA':'PAARKARTE LEEREN','Per confermare, digita esattamente: SVUOTA COPPIA':'Zur Bestätigung genau eingeben: PAARKARTE LEEREN',
+    'Numero uovo':'Eiernummer','Anno':'Jahr','Uovo n. ':'Ei Nr. ','Salva':'Speichern','Da calcolare':'Wird berechnet',
+    'Coppia: ':'Paar: ','Stagione: ':'Saison: ','Uova registrate: ':'Erfasste Eier: ','; integre: ':'; intakt: ',
+    '; rotte: ':'; beschädigt: ','; espulse: ':'; ausgestoßen: ','; rimosse: ':'; entfernt: ',
+    'Gabbia: ':'Käfig: ','Non indicata':'Nicht angegeben','Deposizione: ':'Legezeit: ','Stato: ':'Status: ',
+    'Maschio: ':'Männchen: ','Femmina: ':'Weibchen: ','Mutazione: ':'Mutation: ','Specie: ':'Art: ',
+    'Uova:':'Eier:','Pulli:':'Jungvögel:','Non registrato':'Nicht erfasst',
+    'Data del primo uovo':'Datum des ersten Eis','intervallo tra le deposizioni':'Abstand zwischen den Eiablagen',
+    'ALLEVANDO creerà automaticamente le righe':'ALLEVANDO erstellt die Zeilen automatisch',
+    'Registra i pulli uno alla volta.':'Erfassen Sie die Jungvögel einzeln.',
+    'La procedura non crea alcun backup.':'Dieser Vorgang erstellt keine Sicherung.',
+    'Gelege':'Brut','Gelegekarte':'Brutkarte','Ringjahr':'Beringungsjahr','DATENSATZ LEEREN':'KARTEIKARTE LEEREN',
+    'Stammb 정보를':'Stammbauminformationen','Stammb 정보를':'Stammbauminformationen',
+    'Anello già registrato: ':'Ringnummer bereits registriert: ',
+    'Attenzione:':'Hinweis:'
+  });
+  Object.assign(D.pt, {
+    'SVUOTA COPPIA':'ESVAZIAR CASAL','Per confermare, digita esattamente: SVUOTA COPPIA':'Para confirmar, escreva exatamente: ESVAZIAR CASAL',
+    'Numero uovo':'Número do ovo','Anno':'Ano','Uovo n. ':'Ovo n.º ','Salva':'Guardar','Da calcolare':'A calcular',
+    'Coppia: ':'Casal: ','Stagione: ':'Época: ','Uova registrate: ':'Ovos registados: ','; integre: ':'; intactos: ',
+    '; rotte: ':'; partidos: ','; espulse: ':'; expulsos: ','; rimosse: ':'; removidos: ',
+    'Gabbia: ':'Gaiola: ','Non indicata':'Não indicada','Deposizione: ':'Postura: ','Stato: ':'Estado: ',
+    'Maschio: ':'Macho: ','Femmina: ':'Fêmea: ','Mutazione: ':'Mutação: ','Specie: ':'Espécie: ',
+    'Uova:':'Ovos:','Pulli:':'Crias:','Non registrato':'Não registado',
+    'Data del primo uovo':'Data do primeiro ovo','intervallo tra le deposizioni':'intervalo entre as posturas',
+    'ALLEVANDO creerà automaticamente le righe':'A ALLEVANDO criará automaticamente as linhas',
+    'Registra i pulli uno alla volta.':'Registe as crias uma de cada vez.',
+    'La procedura non crea alcun backup.':'Este procedimento não cria qualquer cópia de segurança.',
+    'postura':'ninhada','Data deposizione':'Data de postura','Data svezzamento':'Data de independência',
+    'Acasalato':'Emparelhado','Deceduto':'Falecida','Registrato manualmente':'Registada manualmente',
+    'Anello già registrato: ':'Número de anilha já registado: '
+  });
+
   const originalTitle = document.title;
   const descriptionMeta = document.querySelector('meta[name="description"]');
   const originalDescription = descriptionMeta ? descriptionMeta.content : '';
@@ -629,6 +716,16 @@
     const select = wrap.querySelector('select');
     select.value = language;
     select.addEventListener('change', () => setLanguage(select.value));
+    window.addEventListener('pageshow', () => {
+      const stored = localStorage.getItem(STORAGE_KEY) || 'it';
+      if (LANGS.includes(stored) && stored !== language) setLanguage(stored);
+      else select.value = language;
+    });
+    window.addEventListener('popstate', () => {
+      const stored = localStorage.getItem(STORAGE_KEY) || 'it';
+      if (LANGS.includes(stored) && stored !== language) setLanguage(stored);
+      else select.value = language;
+    });
   }
   function init() {
     document.documentElement.lang = language;
