@@ -2212,7 +2212,7 @@ async function cercaGenealogiaDashboard(anelloCercato) {
         return;
     }
     if (corrispondenze.length > 1) {
-        messaggioRicercaGenealogica.textContent = "Attenzione: nell'archivio risultano " + corrispondenze.length + " soggetti con questo stesso anello. La ricerca è stata interrotta per evitare di associare la genealogia al soggetto sbagliato.";
+        messaggioRicercaGenealogica.textContent = (window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t("Attenzione: nell'archivio risultano ") : "Attenzione: nell'archivio risultano ") + corrispondenze.length + (window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t(" soggetti con questo stesso anello. La ricerca è stata interrotta per evitare di associare la genealogia al soggetto sbagliato.") : " soggetti con questo stesso anello. La ricerca è stata interrotta per evitare di associare la genealogia al soggetto sbagliato.");
         messaggioRicercaGenealogica.style.color = "#b42318";
         return;
     }
