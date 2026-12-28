@@ -392,6 +392,21 @@ const tag=params.get("tag");
 const covataId=params.get("covata");
 const $=id=>document.getElementById(id);
 
+function fraseConfermaSvuotamento(){
+ return window.ALLEVANDO_I18N?.confirmationPhrase?.() || "SVUOTA SCHEDA";
+}
+function aggiornaInterfacciaConfermaSvuotamento(){
+ const input=$("emptyConfirmation");
+ const label=document.querySelector('label[for="emptyConfirmation"]');
+ if(!input) return;
+ const istruzione=window.ALLEVANDO_I18N?.t?.("Per confermare, digita esattamente:") || "Per confermare, digita esattamente:";
+ if(label) label.textContent=istruzione+" "+fraseConfermaSvuotamento();
+ input.placeholder=fraseConfermaSvuotamento();
+}
+window.addEventListener("allevando:languagechange",aggiornaInterfacciaConfermaSvuotamento);
+document.addEventListener("DOMContentLoaded",aggiornaInterfacciaConfermaSvuotamento);
+
+
 let covata=null;
 let coppia=null;
 let uova=[];
@@ -1569,23 +1584,10 @@ $("covataForm").addEventListener("submit",async e=>{
 
 /* SVUOTA SCHEDA: CONFERMA, RI-AUTENTICAZIONE E RPC */
 
-function getEmptyPairPhrase(){
- return window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t("SVUOTA COPPIA") : "SVUOTA COPPIA";
-}
-function refreshEmptyPairConfirmation(){
- const phrase=getEmptyPairPhrase();
- const label=document.querySelector('label[for="emptyConfirmation"]');
- if(label) label.textContent=(window.ALLEVANDO_I18N ? window.ALLEVANDO_I18N.t("Per confermare, digita esattamente: SVUOTA COPPIA") : "Per confermare, digita esattamente: SVUOTA COPPIA");
- const input=$("emptyConfirmation");
- if(input) input.placeholder=phrase;
- if(input) $("emptySheetButton").disabled=input.value!==phrase||!conteggiSvuotamentoCaricati;
-}
-window.addEventListener("allevando:languagechange",refreshEmptyPairConfirmation);
-refreshEmptyPairConfirmation();
 $("emptyConfirmation").addEventListener("input",()=>{
  const conferma=$("emptyConfirmation").value;
  $("emptySheetButton").disabled=
-  conferma!==getEmptyPairPhrase()||
+  conferma!==fraseConfermaSvuotamento()||
   !conteggiSvuotamentoCaricati;
 });
 
@@ -1611,8 +1613,8 @@ $("emptySheetForm").addEventListener("submit",async e=>{
   return;
  }
 
- if(confirmation!==getEmptyPairPhrase()){
-  message("emptySheetMessage","La frase di conferma non è corretta. Scrivi esattamente "+getEmptyPairPhrase()+ ".","error");
+ if(confirmation!==fraseConfermaSvuotamento()){
+  message("emptySheetMessage","La frase di conferma non è corretta. Scrivi esattamente "+fraseConfermaSvuotamento()+".","error");
   return;
  }
 
@@ -1701,7 +1703,7 @@ $("emptySheetForm").addEventListener("submit",async e=>{
 
   $("emptyPassword").value="";
   button.disabled=!conteggiSvuotamentoCaricati||
-   $("emptyConfirmation").value!==getEmptyPairPhrase();
+   $("emptyConfirmation").value!==fraseConfermaSvuotamento();
  }
 });
 
