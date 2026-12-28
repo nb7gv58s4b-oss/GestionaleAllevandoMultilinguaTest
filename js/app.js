@@ -1927,7 +1927,7 @@ function dashboardPdfTabella(doc, intestazioni, righe, y, opzioni = {}) {
         "Speratura prevista", "Speratura effettiva", "Uova deposte (dato covata)",
         "Uova feconde (dato covata)", "Schiusa prevista", "Schiusa effettiva",
         "RNA maschio storico", "Anno maschio", "Numero anello maschio", "Mutazione maschio",
-        "RNA femmina storica", "Anno femmina", "Numero anello femmina", "Mutazione femmina",
+        "RNA femmina storica", "Anno femmina", "Numero anello femmina", "Mutazione femmina", "RNA padre", "N. padre", "RNA madre", "N. madre", "Nascita",
         "Note", "Covate", "Uova", "Pulli", "Soggetti", "Maschio", "Femmina",
         "Specie", "Sesso", "Data nascita", "Data inanellamento", "Data svezzamento",
         "Uovo di provenienza", "Provenienza", "Mutazione", "Esito", "Numero",
@@ -1941,9 +1941,13 @@ function dashboardPdfTabella(doc, intestazioni, righe, y, opzioni = {}) {
         "Integro", "Rotto", "Espulso dal nido", "Rimosso dall'allevatore", "Vivo", "Deceduto", "Trasferito"
     ]);
     const corpo = righe.length
-        ? righe.map(riga => riga.map(cella =>
-            typeof cella === "string" && etichettePdf.has(cella) ? dashboardPdfTraduci(cella) : cella
-        ))
+        ? righe.map(riga => riga.map(cella => {
+            if (typeof cella !== "string") return cella;
+            if (etichettePdf.has(cella)) return dashboardPdfTraduci(cella);
+            // Le etichette M/F sono fisse; le mutazioni che seguono restano dati dell'allevatore.
+            if (/^M: .* \/ F: .*$/.test(cella)) return dashboardPdfTraduci(cella);
+            return cella;
+        }))
         : [intestazioniTradotte.map((_, indice) => indice === 0 ? dashboardPdfTraduci("Nessun dato registrato") : "")];
 
     doc.autoTable({
