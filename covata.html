@@ -438,6 +438,7 @@ const CONDIZIONI=[
  "Rimosso dall'allevatore"
 ];
 
+function testoConfermaTradotto(testo){return window.ALLEVANDO_I18N?.t?.(String(testo))||String(testo);}
 function message(id,text,cls=""){
  $(id).textContent=text;
  $(id).className=cls;
@@ -1128,7 +1129,7 @@ function renderBreederGenealogy(area,label,breeder,ancestorMap){
  card.appendChild(makeElement("p","", "Anello: "+genealogyText(breeder.anello)));
  card.appendChild(makeElement("p","", "Sesso: "+genealogyText(breeder.sesso)));
  card.appendChild(makeElement("p","", "Mutazione: "+genealogyText(breeder.mutazione)));
- card.appendChild(makeElement("p","", "Specie: "+genealogyText(breeder.specie)));
+ card.appendChild(makeElement("p","", "Specie: "+(breeder.specie?String(breeder.specie):"Non registrata")));
  card.appendChild(renderAncestorLine("Padre",ancestorMap.get(breeder.padre_id)));
  card.appendChild(renderAncestorLine("Madre",ancestorMap.get(breeder.madre_id)));
  area.appendChild(card);
@@ -1452,12 +1453,12 @@ async function transferChick(id,button){
   return;
  }
 
- const conferma=confirm(
+ const conferma=confirm(testoConfermaTradotto(
   "Vuoi trasferire questo pullo nell'archivio riproduttori?\n\n"+
   "Il trasferimento è immediato e non dipende dall'età. " +
   "Il sesso può restare Non determinato.\n\n"+
   "Prima di continuare, salva eventuali modifiche ancora non salvate."
- );
+ ));
 
  if(!conferma)return;
 
@@ -1618,14 +1619,14 @@ $("emptySheetForm").addEventListener("submit",async e=>{
   return;
  }
 
- const risposta=window.confirm(
+ const risposta=window.confirm(testoConfermaTradotto(
   "ATTENZIONE!\n\n"+
   "Stai per eliminare definitivamente l'intera coppia e TUTTE le sue stagioni, covate, uova e pulli.\n\n"+
   "Prima di continuare, assicurati di aver esportato e salvato il PDF della scheda, se vuoi conservarne una copia.\n\n"+
   "ATTENZIONE: non verrà creato alcun backup e i dati eliminati non potranno essere recuperati.\n\n"+
   "Account e Smart Card/QR resteranno disponibili; la Smart Card verrà scollegata dai dati eliminati.\n\n"+
   "Vuoi procedere con la cancellazione definitiva?"
- );
+ ));
 
  if(!risposta)return;
 
