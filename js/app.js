@@ -477,12 +477,20 @@ function creaCella(riga, testo, classe = "") {
 
 function formattaData(data) {
     if (!data) return "";
+    const parti = String(data).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!parti) return data;
+    const anno = Number(parti[1]), mese = Number(parti[2]), giorno = Number(parti[3]);
+    const dataUtc = new Date(Date.UTC(anno, mese - 1, giorno));
+    if (dataUtc.getUTCFullYear() !== anno || dataUtc.getUTCMonth() !== mese - 1 || dataUtc.getUTCDate() !== giorno) return data;
+    const lingua = window.ALLEVANDO_I18N?.language || "it";
+    const locale = ({it:"it-IT",en:"en-GB",es:"es-ES",fr:"fr-FR",de:"de-DE",pt:"pt-PT"})[lingua] || "it-IT";
+    return new Intl.DateTimeFormat(locale, { day:"2-digit", month:"2-digit", year:"numeric", timeZone:"UTC" }).format(dataUtc);
+}
 
-    const parti = data.split("-");
-
-    if (parti.length !== 3) return data;
-
-    return parti[2] + "/" + parti[1] + "/" + parti[0];
+// La forma grammaticale è solo di presentazione: il valore di stato resta invariato.
+function statoVisualizzatoPerSesso(stato, sesso) {
+    if (String(sesso || "").trim().toLowerCase() !== "femmina") return stato;
+    return ({ Accoppiato:"Accoppiata", Ceduto:"Ceduta", Deceduto:"Deceduta" })[stato] || stato;
 }
 
 function creaTabella(classe, intestazioni) {
@@ -942,9 +950,12 @@ async function caricaNumeroSoggetti() {
         const { data: conteggioPulli, error: errorePulli } = await client.rpc(
             "conta_pulli_non_trasferiti"
         );
+        const numeroPulliNonTrasferiti = Number(conteggioPulli ?? 0);
         statPulliNonTrasferiti.textContent = errorePulli
             ? "Dato non disponibile"
-            : "di cui " + (conteggioPulli ?? 0) + " pulli non trasferiti";
+            : numeroPulliNonTrasferiti === 1
+                ? "di cui 1 pullo non trasferito"
+                : "di cui " + numeroPulliNonTrasferiti + " pulli non trasferiti";
         if (errorePulli) console.error("Errore conteggio pulli non trasferiti:", errorePulli);
     }
 }
@@ -1608,7 +1619,7 @@ function mostraNatiRegistro(elenco) {
         ["Disponibile", "Accoppiato", "Ceduto", "Deceduto"].forEach(stato => {
             const opzione = document.createElement("option");
             opzione.value = stato;
-            opzione.textContent = stato;
+            opzione.textContent = statoVisualizzatoPerSesso(stato, soggetto.sesso);
             if (stato === "Accoppiato") opzione.disabled = true;
             selettoreStato.appendChild(opzione);
         });
@@ -2922,14 +2933,13 @@ async function esportaDashboardPDF() {
         doc.save(nomeFile);
 
         exportPdfMessage.textContent =
-            dashboardPdfTraduci("PDF completo dell'allevamento per la stagione") + " " + anno +
-            " " + dashboardPdfTraduci("generato correttamente.");
+            "PDF completo dell'allevamento per la stagione " + anno + " generato correttamente.";
         exportPdfMessage.style.color = "#285b3d";
 
     } catch (errore) {
         console.error("Esportazione PDF dashboard ALLEVANDO:", errore);
         exportPdfMessage.textContent =
-            dashboardPdfTraduci("Esportazione PDF non completata:") + " " + errore.message;
+            "Esportazione PDF non completata: " + errore.message;
         exportPdfMessage.style.color = "#b42318";
     } finally {
         exportPdfButton.disabled = false;
@@ -2941,6 +2951,22 @@ if (exportPdfButton) {
     exportPdfButton.addEventListener("click", esportaDashboardPDF);
 }
 
+// Le date già renderizzate vengono ricostruite nella lingua selezionata.
+// Le chiamate sono di sola lettura e non modificano i dati Supabase.
+let revisioneRenderLingua = 0;
+window.addEventListener("allevando:languagechange", async () => {
+    const revisione = ++revisioneRenderLingua;
+    if (!client || !appArea || appArea.hidden) return;
+    try {
+        await caricaCoppie();
+        if (revisione !== revisioneRenderLingua) return;
+        await caricaDashboard();
+        if (revisione !== revisioneRenderLingua) return;
+        await caricaRegistroNati();
+    } catch (errore) {
+        console.warn("Aggiornamento delle date dopo il cambio lingua non completato:", errore);
+    }
+});
 
 // --------------------------------------------------
 // AVVIO APPLICAZIONE
