@@ -474,8 +474,14 @@ function hide(id){$(id).classList.add("hidden")}
 function valore(v){return v===null||v===undefined?"":v}
 function dataIt(v){
 if(!v)return "Non indicata";
-const p=v.split("-");
-return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:v;
+const p=String(v).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+if(!p)return v;
+const y=Number(p[1]),m=Number(p[2]),d=Number(p[3]);
+const date=new Date(Date.UTC(y,m-1,d));
+if(date.getUTCFullYear()!==y||date.getUTCMonth()!==m-1||date.getUTCDate()!==d)return v;
+const lang=window.ALLEVANDO_I18N?.language||"it";
+const locale=({it:"it-IT",en:"en-GB",es:"es-ES",fr:"fr-FR",de:"de-DE",pt:"pt-PT"})[lang]||"it-IT";
+return new Intl.DateTimeFormat(locale,{day:"2-digit",month:"2-digit",year:"numeric",timeZone:"UTC"}).format(date);
 }
 function normalizza(v){return String(v||"").trim().toLowerCase()}
 function statoEscluso(stato){
@@ -493,7 +499,7 @@ return soggettiMaschi.concat(soggettiFemmine)
 
 function descrizioneSoggetto(s){
 let testo=s.anello||"Soggetto";
-if(s.sesso)testo+=" — "+s.sesso;
+if(s.sesso)testo+=" — "+(window.ALLEVANDO_I18N?.t?.(s.sesso)||s.sesso);
 if(s.mutazione)testo+=" — "+s.mutazione;
 return testo;
 }
@@ -523,6 +529,11 @@ if(archivio.some(s=>s.id===precedenteB))selectB.value=precedenteB;
 
 aggiornaCampiParentela();
 }
+
+window.addEventListener("allevando:languagechange",()=>{
+if($("genealogySubjectA")&&$("genealogySubjectB"))popolaSelettoriParentela();
+if(stagioneSelezionata)renderCovate();
+});
 
 function soggettiSelezionatiParentela(){
 const idA=$("genealogySubjectA").value;
@@ -1115,6 +1126,12 @@ risultato.appendChild(completo);
 }
 area.replaceChildren(risultato);
 }
+
+window.addEventListener("allevando:languagechange",()=>{
+if($("maschio_anello")?.value?.trim()&&$("femmina_anello")?.value?.trim()){
+aggiornaControlloConsanguineita();
+}
+});
 
 // --------------------------------------------------
 // CARICAMENTO SOGGETTI DISPONIBILI
