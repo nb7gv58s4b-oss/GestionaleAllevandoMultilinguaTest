@@ -535,11 +535,24 @@ function addDays(dateValue,daysValue){
 }
 
 function formatDate(dateValue){
- if(!dateValue)return "";
- const parts=String(dateValue).slice(0,10).split("-");
- if(parts.length!==3)return dateValue;
- return parts[2]+"/"+parts[1]+"/"+parts[0];
+  if(!dateValue)return "";
+  const parts=String(dateValue).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(!parts)return dateValue;
+  const year=Number(parts[1]),month=Number(parts[2]),day=Number(parts[3]);
+  const date=new Date(Date.UTC(year,month-1,day));
+  if(date.getUTCFullYear()!==year||date.getUTCMonth()!==month-1||date.getUTCDate()!==day)return dateValue;
+  const lang=window.ALLEVANDO_I18N?.language||"it";
+  const locale=({it:"it-IT",en:"en-GB",es:"es-ES",fr:"fr-FR",de:"de-DE",pt:"pt-PT"})[lang]||"it-IT";
+  return new Intl.DateTimeFormat(locale,{day:"2-digit",month:"2-digit",year:"numeric",timeZone:"UTC"}).format(date);
 }
+
+function aggiornaDateTabellaPulli(){
+ document.querySelectorAll("[data-allevando-iso-date]").forEach(element=>{
+  const data=element.dataset.allevandoIsoDate;
+  if(data)element.textContent=formatDate(data)||"—";
+ });
+}
+window.addEventListener("allevando:languagechange",aggiornaDateTabellaPulli);
 
 function valoreGabbia(){
  return coppia?.gabbia||covata?.gabbia||"";
@@ -1074,20 +1087,28 @@ function renderChicks(){
    formatDate(chick.data_nascita)||"—"
   ];
 
-  values.forEach(value=>row.appendChild(makeElement("td","",value)));
+  values.forEach((value,index)=>{
+   const cell=makeElement("td","",value);
+   if(index===5&&chick.data_nascita)cell.dataset.allevandoIsoDate=String(chick.data_nascita).slice(0,10);
+   row.appendChild(cell);
+  });
 
   const ringDateCell=makeElement("td");
+  const dataInanellamento=addDays(chick.data_nascita,$("giorni_inanellamento").value);
   const ringDateValue=makeElement(
    "span","",
-   formatDate(addDays(chick.data_nascita,$("giorni_inanellamento").value))||"Da calcolare"
+   formatDate(dataInanellamento)||"Da calcolare"
   );
 
   ringDateValue.id="chick-table-ringdate-"+chick.id;
+  if(dataInanellamento)ringDateValue.dataset.allevandoIsoDate=String(dataInanellamento).slice(0,10);
   ringDateCell.appendChild(ringDateValue);
   row.appendChild(ringDateCell);
 
+  const weaningCell=makeElement("td","",formatDate(chick.data_svezzamento)||"—");
+  if(chick.data_svezzamento)weaningCell.dataset.allevandoIsoDate=String(chick.data_svezzamento).slice(0,10);
+  row.appendChild(weaningCell);
   [
-   formatDate(chick.data_svezzamento)||"—",
    chick.stato||"—",
    egg?"N. "+egg.numero:"Non specificato"
   ].forEach(value=>row.appendChild(makeElement("td","",value)));
@@ -1570,9 +1591,10 @@ $("covataForm").addEventListener("submit",async e=>{
 
   await caricaConteggiSvuotamento();
 
+  const numeroUovaSincronizzate = uova.length;
   message(
    "saveMessage",
-   "Covata salvata correttamente. Uova sincronizzate: "+uova.length+" registrate.",
+   "Covata salvata correttamente. Uova sincronizzate: "+numeroUovaSincronizzate+" registrate.",
    "success"
   );
 
