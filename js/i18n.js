@@ -99,7 +99,7 @@
       'Ricerca in corso...':'Searching...','Inserisci il numero completo dell\'anello.':'Enter the full ring number.','Ricerca...':'Searching...',
       'Nessun soggetto trovato nell\'archivio riproduttori con questo numero di anello. Verifica di aver inserito il numero completo.':'No bird with this ring number was found in the breeder archive. Check that you entered the full number.',
       'Seleziona una stagione riproduttiva.':'Select a breeding season.','Preparazione PDF...':'Preparing PDF...','Raccolta dei dati della stagione ':'Collecting data for season ',
-      'generato correttamente.':'generated successfully.','Esportazione PDF non completata:':'PDF export could not be completed:','Non indicato':'Not specified','Non indicata':'Not specified',
+      'generato correttamente.':'generated successfully.','Esportazione PDF non completata:':'PDF export could not be completed:','Non indicato':'Not specified','Non indicata':'Not specified','Non determinato':'Undetermined','Non determinata':'Undetermined',
       'RNA non valido: usa soltanto lettere e numeri, senza spazi o trattini.':'Invalid RNA: use letters and numbers only, without spaces or hyphens.',
       'L\'anno dell\'anello deve contenere esattamente quattro cifre.':'The ring year must contain exactly four digits.','Il numero dell\'anello deve contenere soltanto cifre.':'The ring number must contain digits only.',
       'fecondo':'fertile','schiuso':'hatched','non schiuso':'not hatched','pullo morto nell\'uovo':'chick died in the egg','non fecondo':'infertile','da verificare':'to be checked','trasferito':'transferred'
@@ -116,7 +116,7 @@
       'Nessun risultato da visualizzare.':'No hay resultados para mostrar.','Senza anello':'Sin anilla','Dato non disponibile':'Dato no disponible','Nessun promemoria per questa stagione.':'No hay recordatorios para esta temporada.',
       'Impossibile caricare i promemoria.':'No se pudieron cargar los recordatorios.','Nessun promemoria registrato per questa stagione.':'No hay recordatorios registrados para esta temporada.','Ricerca in corso...':'Buscando...',
       'Inserisci il numero completo dell\'anello.':'Introduce el número completo de la anilla.','Ricerca...':'Buscando...','Seleziona una stagione riproduttiva.':'Selecciona una temporada de cría.',
-      'Preparazione PDF...':'Preparando PDF...','Raccolta dei dati della stagione ':'Recopilando los datos de la temporada ','Non indicato':'No indicado','Non indicata':'No indicada',
+      'Preparazione PDF...':'Preparando PDF...','Raccolta dei dati della stagione ':'Recopilando los datos de la temporada ','Non indicato':'No indicado','Non indicata':'No indicada','Non determinato':'Indeterminado','Non determinata':'Indeterminada',
       'RNA non valido: usa soltanto lettere e numeri, senza spazi o trattini.':'RNA no válido: utiliza solo letras y números, sin espacios ni guiones.','L\'anno dell\'anello deve contenere esattamente quattro cifre.':'El año de la anilla debe contener exactamente cuatro cifras.',
       'Il numero dell\'anello deve contenere soltanto cifre.':'El número de la anilla solo puede contener cifras.','fecondo':'fértil','schiuso':'eclosionado','non schiuso':'no eclosionado','pullo morto nell\'uovo':'polluelo muerto en el huevo','non fecondo':'infértil','da verificare':'por comprobar','trasferito':'transferido'
     },
@@ -132,7 +132,7 @@
       'Nessun risultato da visualizzare.':'Aucun résultat à afficher.','Senza anello':'Sans bague','Dato non disponibile':'Donnée indisponible','Nessun promemoria per questa stagione.':'Aucun rappel pour cette saison.',
       'Impossibile caricare i promemoria.':'Impossible de charger les rappels.','Nessun promemoria registrato per questa stagione.':'Aucun rappel enregistré pour cette saison.','Ricerca in corso...':'Recherche en cours...',
       'Inserisci il numero completo dell\'anello.':'Saisissez le numéro complet de la bague.','Ricerca...':'Recherche...','Seleziona una stagione riproduttiva.':'Sélectionnez une saison de reproduction.',
-      'Preparazione PDF...':'Préparation du PDF...','Raccolta dei dati della stagione ':'Collecte des données de la saison ','Non indicato':'Non indiqué','Non indicata':'Non indiquée',
+      'Preparazione PDF...':'Préparation du PDF...','Raccolta dei dati della stagione ':'Collecte des données de la saison ','Non indicato':'Non indiqué','Non indicata':'Non indiquée','Non determinato':'Indéterminé','Non determinata':'Indéterminée',
       'RNA non valido: usa soltanto lettere e numeri, senza spazi o trattini.':'RNA invalide : utilisez uniquement des lettres et des chiffres, sans espaces ni tirets.','L\'anno dell\'anello deve contenere esattamente quattro cifre.':'L’année de la bague doit comporter exactement quatre chiffres.',
       'Il numero dell\'anello deve contenere soltanto cifre.':'Le numéro de bague doit contenir uniquement des chiffres.','fecondo':'fécondé','schiuso':'éclos','non schiuso':'non éclos','pullo morto nell\'uovo':'oisillon mort dans l’œuf','non fecondo':'non fécondé','da verificare':'à vérifier','trasferito':'transféré'
     },
@@ -148,7 +148,7 @@
       'Nessun risultato da visualizzare.':'Keine Ergebnisse vorhanden.','Senza anello':'Ohne Ring','Dato non disponibile':'Daten nicht verfügbar','Nessun promemoria per questa stagione.':'Keine Erinnerungen für diese Saison.',
       'Impossibile caricare i promemoria.':'Erinnerungen können nicht geladen werden.','Nessun promemoria registrato per questa stagione.':'Für diese Saison sind keine Erinnerungen erfasst.','Ricerca in corso...':'Suche läuft...',
       'Inserisci il numero completo dell\'anello.':'Gib die vollständige Ringnummer ein.','Ricerca...':'Suche...','Seleziona una stagione riproduttiva.':'Wähle eine Zuchtsaison aus.',
-      'Preparazione PDF...':'PDF wird vorbereitet...','Raccolta dei dati della stagione ':'Daten der Saison werden gesammelt: ','Non indicato':'Nicht angegeben','Non indicata':'Nicht angegeben',
+      'Preparazione PDF...':'PDF wird vorbereitet...','Raccolta dei dati della stagione ':'Daten der Saison werden gesammelt: ','Non indicato':'Nicht angegeben','Non indicata':'Nicht angegeben','Non determinato':'Unbestimmt','Non determinata':'Unbestimmt',
       'RNA non valido: usa soltanto lettere e numeri, senza spazi o trattini.':'Ungültige RNA: nur Buchstaben und Zahlen ohne Leerzeichen oder Bindestriche verwenden.','L\'anno dell\'anello deve contenere esattamente quattro cifre.':'Das Ringjahr muss genau vier Ziffern enthalten.',
       'Il numero dell\'anello deve contenere soltanto cifre.':'Die Ringnummer darf nur Ziffern enthalten.','fecondo':'befruchtet','schiuso':'geschlüpft','non schiuso':'nicht geschlüpft','pullo morto nell\'uovo':'Jungvogel im Ei verstorben','non fecondo':'unbefruchtet','da verificare':'zu prüfen','trasferito':'übertragen'
     },
@@ -164,7 +164,7 @@
       'Nessun risultato da visualizzare.':'Não há resultados para apresentar.','Senza anello':'Sem anilha','Dato non disponibile':'Dado indisponível','Nessun promemoria per questa stagione.':'Não há lembretes para esta época.',
       'Impossibile caricare i promemoria.':'Não foi possível carregar os lembretes.','Nessun promemoria registrato per questa stagione.':'Não há lembretes registados para esta época.','Ricerca in corso...':'A pesquisar...',
       'Inserisci il numero completo dell\'anello.':'Introduza o número completo da anilha.','Ricerca...':'A pesquisar...','Seleziona una stagione riproduttiva.':'Selecione uma época de reprodução.',
-      'Preparazione PDF...':'A preparar o PDF...','Raccolta dei dati della stagione ':'A recolher os dados da época ','Non indicato':'Não indicado','Non indicata':'Não indicada',
+      'Preparazione PDF...':'A preparar o PDF...','Raccolta dei dati della stagione ':'A recolher os dados da época ','Non indicato':'Não indicado','Non indicata':'Não indicada','Non determinato':'Indeterminado','Non determinata':'Indeterminada',
       'RNA non valido: usa soltanto lettere e numeri, senza spazi o trattini.':'RNA inválido: utilize apenas letras e números, sem espaços ou hífenes.','L\'anno dell\'anello deve contenere esattamente quattro cifre.':'O ano da anilha deve conter exatamente quatro algarismos.',
       'Il numero dell\'anello deve contenere soltanto cifre.':'O número da anilha deve conter apenas algarismos.','fecondo':'fértil','schiuso':'eclodido','non schiuso':'não eclodido','pullo morto nell\'uovo':'cria morta no ovo','non fecondo':'infértil','da verificare':'por verificar','trasferito':'transferido'
     }
@@ -1120,6 +1120,152 @@
     fr:{Maschio:'Mâle',Femmina:'Femelle'}, de:{Maschio:'Männchen',Femmina:'Weibchen'},
     pt:{Maschio:'Macho',Femmina:'Fêmea'}
   };
+
+  // Dizionario canonico finale: correzioni semantiche e di genere applicate
+  // dopo le normalizzazioni legacy, senza alterare i valori salvati dall'allevatore.
+  const FINAL_DISPLAY_TRANSLATIONS = {
+    en: {
+      'Accoppiata':'Paired','Ceduta':'Transferred','Deceduta':'Deceased',
+      'Controllo genealogico in corso...':'Checking genealogy...',
+      "Non è stato possibile identificare entrambi i soggetti nell'elenco caricato. Il controllo genealogico non è stato eseguito.":'The two birds could not both be identified in the loaded list. The genealogy check was not performed.',
+      'ID genealogici non disponibili. Il controllo non è stato eseguito.':'Genealogy IDs are unavailable. The check was not performed.',
+      'I due campi identificano lo stesso soggetto. Seleziona due riproduttori differenti.':'Both fields identify the same bird. Select two different breeding birds.',
+      'Il database non ha restituito risultati. Non è possibile valutare la genealogia.':'The database returned no results. The genealogy cannot be assessed.',
+      'ATTENZIONE: sono stati individuati antenati comuni nella genealogia registrata.':'WARNING: common ancestors were found in the recorded genealogy.',
+      'Antenati comuni individuati':'Common ancestors found','Antenato comune':'Common ancestor',
+      'Distanza dal maschio':'Distance from male','Distanza dalla femmina':'Distance from female','Contributo stimato':'Estimated contribution',
+      'Nessun antenato comune trovato tra quelli registrati. Se mancano dati genealogici, potrebbero esserci altri legami non ancora visibili.':'No common ancestors were found among those recorded. If genealogical data is missing, other relationships may not yet be visible.',
+      'Le generazioni controllate risultano complete entro il limite di 10 generazioni. Non sono stati rilevati altri antenati comuni nei dati esaminati.':'The checked generations are complete within the 10-generation limit. No other common ancestors were found in the data examined.',
+      'Raccolta dei dati della stagione ':'Collecting data for season ',
+      'Esportazione PDF non completata: ':'PDF export was not completed: '
+    },
+    es: {
+      'Accoppiata':'Emparejada','Ceduta':'Cedida','Deceduta':'Fallecida',
+      'Controllo genealogico in corso...':'Comprobando la genealogía...',
+      "Non è stato possibile identificare entrambi i soggetti nell'elenco caricato. Il controllo genealogico non è stato eseguito.":'No ha sido posible identificar a las dos aves en la lista cargada. No se ha realizado la comprobación genealógica.',
+      'ID genealogici non disponibili. Il controllo non è stato eseguito.':'Los identificadores genealógicos no están disponibles. No se ha realizado la comprobación.',
+      'I due campi identificano lo stesso soggetto. Seleziona due riproduttori differenti.':'Los dos campos identifican la misma ave. Selecciona dos reproductores diferentes.',
+      'Il database non ha restituito risultati. Non è possibile valutare la genealogia.':'La base de datos no ha devuelto resultados. No es posible evaluar la genealogía.',
+      'ATTENZIONE: sono stati individuati antenati comuni nella genealogia registrata.':'ATENCIÓN: se han encontrado antepasados comunes en la genealogía registrada.',
+      'Antenati comuni individuati':'Antepasados comunes encontrados','Antenato comune':'Antepasado común',
+      'Distanza dal maschio':'Distancia respecto al macho','Distanza dalla femmina':'Distancia respecto a la hembra','Contributo stimato':'Contribución estimada',
+      'Nessun antenato comune trovato tra quelli registrati. Se mancano dati genealogici, potrebbero esserci altri legami non ancora visibili.':'No se han encontrado antepasados comunes entre los registrados. Si faltan datos genealógicos, puede haber otros vínculos que todavía no sean visibles.',
+      'Le generazioni controllate risultano complete entro il limite di 10 generazioni. Non sono stati rilevati altri antenati comuni nei dati esaminati.':'Las generaciones comprobadas están completas dentro del límite de 10 generaciones. No se han detectado otros antepasados comunes en los datos examinados.',
+      'Giorni per la speratura':'Días hasta la ovoscopia','I giorni per la speratura':'Días hasta la ovoscopia',
+      'Speratura prevista (calcolo automatico)':'Ovoscopia prevista (cálculo automático)','Speratura prevista':'Ovoscopia prevista','Speratura effettiva':'Ovoscopia realizada',
+      'Registra un nuovo pullo':'Registrar un nuevo pichón','Registra pullo':'Registrar pichón',"pullo morto nell'uovo":"pichón muerto en el huevo",
+      'Data deposizione':'Fecha de puesta','Data deposizione (primo uovo)':'Fecha de puesta (primer huevo)','Deposizione':'Puesta','Intervallo tra deposizioni (giorni)':'Intervalo entre huevos (días)',
+      'Raccolta dei dati della stagione ':'Recopilando los datos de la temporada ',
+      'Esportazione PDF non completata: ':'La exportación del PDF no se ha completado: '
+    },
+    fr: {
+      'Accoppiata':'Appariée','Ceduta':'Cédée','Deceduta':'Décédée',
+      'Controllo genealogico in corso...':'Vérification de la généalogie en cours…',
+      "Non è stato possibile identificare entrambi i soggetti nell'elenco caricato. Il controllo genealogico non è stato eseguito.":'Les deux oiseaux n’ont pas pu être identifiés dans la liste chargée. La vérification généalogique n’a pas été effectuée.',
+      'ID genealogici non disponibili. Il controllo non è stato eseguito.':'Les identifiants généalogiques ne sont pas disponibles. La vérification n’a pas été effectuée.',
+      'I due campi identificano lo stesso soggetto. Seleziona due riproduttori differenti.':'Les deux champs désignent le même oiseau. Sélectionnez deux reproducteurs différents.',
+      'Il database non ha restituito risultati. Non è possibile valutare la genealogia.':'La base de données n’a renvoyé aucun résultat. Il est impossible d’évaluer la généalogie.',
+      'ATTENZIONE: sono stati individuati antenati comuni nella genealogia registrata.':'ATTENTION : des ancêtres communs ont été trouvés dans la généalogie enregistrée.',
+      'Antenati comuni individuati':'Ancêtres communs trouvés','Antenato comune':'Ancêtre commun',
+      'Distanza dal maschio':'Distance depuis le mâle','Distanza dalla femmina':'Distance depuis la femelle','Contributo stimato':'Contribution estimée',
+      'Nessun antenato comune trovato tra quelli registrati. Se mancano dati genealogici, potrebbero esserci altri legami non ancora visibili.':'Aucun ancêtre commun n’a été trouvé parmi ceux qui sont enregistrés. Si des données généalogiques manquent, d’autres liens peuvent ne pas être encore visibles.',
+      'Le generazioni controllate risultano complete entro il limite di 10 generazioni. Non sono stati rilevati altri antenati comuni nei dati esaminati.':'Les générations vérifiées sont complètes dans la limite de 10 générations. Aucun autre ancêtre commun n’a été détecté dans les données examinées.',
+      'Raccolta dei dati della stagione ':'Collecte des données de la saison ',
+      'Esportazione PDF non completata: ':'L’exportation du PDF n’a pas abouti : '
+    },
+    de: {
+      'Accoppiata':'Verpaart','Ceduta':'Abgegeben','Deceduta':'Verstorben',
+      'Controllo genealogico in corso...':'Die Abstammung wird überprüft…',
+      "Non è stato possibile identificare entrambi i soggetti nell'elenco caricato. Il controllo genealogico non è stato eseguito.":'Beide Vögel konnten in der geladenen Liste nicht eindeutig identifiziert werden. Die Abstammungsprüfung wurde nicht durchgeführt.',
+      'ID genealogici non disponibili. Il controllo non è stato eseguito.':'Die Abstammungs-IDs sind nicht verfügbar. Die Prüfung wurde nicht durchgeführt.',
+      'I due campi identificano lo stesso soggetto. Seleziona due riproduttori differenti.':'Beide Felder bezeichnen denselben Vogel. Wählen Sie zwei verschiedene Zuchtvögel aus.',
+      'Il database non ha restituito risultati. Non è possibile valutare la genealogia.':'Die Datenbank hat keine Ergebnisse zurückgegeben. Die Abstammung kann nicht bewertet werden.',
+      'ATTENZIONE: sono stati individuati antenati comuni nella genealogia registrata.':'ACHTUNG: In der erfassten Abstammung wurden gemeinsame Vorfahren gefunden.',
+      'Antenati comuni individuati':'Gemeinsame Vorfahren gefunden','Antenato comune':'Gemeinsamer Vorfahr',
+      'Distanza dal maschio':'Abstand zum Männchen','Distanza dalla femmina':'Abstand zum Weibchen','Contributo stimato':'Geschätzter Beitrag',
+      'Nessun antenato comune trovato tra quelli registrati. Se mancano dati genealogici, potrebbero esserci altri legami non ancora visibili.':'Unter den erfassten Vorfahren wurden keine gemeinsamen Vorfahren gefunden. Bei fehlenden Abstammungsdaten können weitere Verwandtschaftsbeziehungen noch unentdeckt sein.',
+      'Le generazioni controllate risultano complete entro il limite di 10 generazioni. Non sono stati rilevati altri antenati comuni nei dati esaminati.':'Die geprüften Generationen sind innerhalb der Grenze von 10 Generationen vollständig. In den untersuchten Daten wurden keine weiteren gemeinsamen Vorfahren festgestellt.',
+      'Password aggiornata correttamente. Verrai riportato alla pagina di accesso.':'Das Passwort wurde erfolgreich aktualisiert. Sie werden zur Anmeldeseite weitergeleitet.',
+      "Stai per eliminare definitivamente l'intera coppia e TUTTE le sue stagioni, covate, uova e pulli.\n\n":'Sie sind dabei, das gesamte Paar und ALLE zugehörigen Saisons, Bruten, Eier und Jungvögel endgültig zu löschen.\n\n',
+      "Inserisci l'email dell'allevatore per visualizzare tutte le Smart Card già assegnate. Potrai crearne altre oppure eliminare quelle non ancora collegate.":'Geben Sie die E-Mail-Adresse des Züchters ein, um alle bereits zugewiesenen Smart Cards anzuzeigen. Sie können weitere Karten erstellen oder noch nicht verknüpfte Karten löschen.',
+      'Raccolta dei dati della stagione ':'Daten der Saison werden gesammelt: ',
+      'Esportazione PDF non completata: ':'PDF-Export nicht abgeschlossen: '
+    },
+    pt: {
+      'Accoppiata':'Emparelhada','Ceduta':'Cedida','Deceduta':'Falecida',
+      'Non determinato':'Indeterminado','No determinado':'Indeterminado','Não determinado':'Indeterminado','Non determinata':'Indeterminada',
+      'Controllo genealogico in corso...':'A verificar a genealogia...',
+      "Non è stato possibile identificare entrambi i soggetti nell'elenco caricato. Il controllo genealogico non è stato eseguito.":'Não foi possível identificar as duas aves na lista carregada. A verificação genealógica não foi efetuada.',
+      'ID genealogici non disponibili. Il controllo non è stato eseguito.':'Os IDs genealógicos não estão disponíveis. A verificação não foi efetuada.',
+      'I due campi identificano lo stesso soggetto. Seleziona due riproduttori differenti.':'Os dois campos identificam a mesma ave. Selecione dois reprodutores diferentes.',
+      'Il database non ha restituito risultati. Non è possibile valutare la genealogia.':'A base de dados não devolveu resultados. Não é possível avaliar a genealogia.',
+      'ATTENZIONE: sono stati individuati antenati comuni nella genealogia registrata.':'ATENÇÃO: foram encontrados antepassados comuns na genealogia registada.',
+      'Antenati comuni individuati':'Antepassados comuns encontrados','Antenato comune':'Antepassado comum',
+      'Distanza dal maschio':'Distância em relação ao macho','Distanza dalla femmina':'Distância em relação à fêmea','Contributo stimato':'Contributo estimado',
+      'Nessun antenato comune trovato tra quelli registrati. Se mancano dati genealogici, potrebbero esserci altri legami non ancora visibili.':'Não foram encontrados antepassados comuns entre os que estão registados. Se faltarem dados genealógicos, poderão existir outras relações ainda não visíveis.',
+      'Le generazioni controllate risultano complete entro il limite di 10 generazioni. Non sono stati rilevati altri antenati comuni nei dati esaminati.':'As gerações verificadas estão completas dentro do limite de 10 gerações. Não foram detetados outros antepassados comuns nos dados analisados.',
+      'Covata':'Ninhada','Covate':'Ninhadas','Data deposizione':'Data de postura','Data deposizione (primo uovo)':'Data de postura (primeiro ovo)',
+      'Deposizione':'Postura','Intervallo tra deposizioni (giorni)':'Intervalo entre ovos (dias)',
+      'Raccolta dei dati della stagione ':'A recolher os dados da época ',
+      'Esportazione PDF non completata: ':'A exportação do PDF não foi concluída: '
+    }
+  };
+  for (const [code, entries] of Object.entries(FINAL_DISPLAY_TRANSLATIONS)) Object.assign(D[code], entries);
+  Object.assign(DISPLAY_VALUES.pt, { 'Non determinato':'Indeterminado' });
+  // Anche i valori storici fissi del contatore usano la stessa forma grammaticale.
+  Object.assign(D.en, {'di cui 0 pulli non trasferiti':'including 0 untransferred chicks','di cui 2 pulli non trasferiti':'including 2 untransferred chicks'});
+  Object.assign(D.es, {'di cui 0 pulli non trasferiti':'incluye 0 pichones no transferidos','di cui 2 pulli non trasferiti':'incluye 2 pichones no transferidos'});
+  Object.assign(D.fr, {'di cui 0 pulli non trasferiti':'dont 0 oisillons non transférés','di cui 2 pulli non trasferiti':'dont 2 oisillons non transférés'});
+  Object.assign(D.de, {'di cui 0 pulli non trasferiti':'darunter 0 nicht übertragene Jungvögel','di cui 2 pulli non trasferiti':'darunter 2 nicht übertragene Jungvögel'});
+  Object.assign(D.pt, {'di cui 0 pulli non trasferiti':'inclui 0 crias não transferidas','di cui 2 pulli non trasferiti':'inclui 2 crias não transferidas'});
+  D.de["La nuova stagione non compare ancora nell'elenco. Ricarica la scheda e verifica."] = 'Die neue Saison wird noch nicht in der Liste angezeigt. Laden Sie den Datensatz neu und prüfen Sie es erneut.';
+  for (const [key, val] of Object.entries(D.de)) {
+    if (typeof val !== 'string') continue;
+    D.de[key] = val
+      .replace(/\bGib\b/g, 'Geben Sie')
+      .replace(/\bWähle\b/g, 'Wählen Sie')
+      .replace(/\bPrüfe\b/g, 'Prüfen Sie')
+      .replace(/\bLade\b/g, 'Laden Sie')
+      .replace(/\bSpeichere\b/g, 'Speichern Sie')
+      .replace(/\bStelle\b/g, 'Stellen Sie')
+      .replace(/Möchtest Sie/g, 'Möchten Sie')
+      .replace(/Sie kannst/g, 'Sie können')
+      .replace(/Sie bist/g, 'Sie sind')
+      .replace(/Sie wirst/g, 'Sie werden')
+      .replace(/gespeichert hast/g, 'gespeichert haben');
+  }
+  // In inglese l'ambiente di allevamento viene chiamato sempre "aviary".
+  for (const [key, val] of Object.entries(D.en)) {
+    if (typeof val !== 'string') continue;
+    D.en[key] = val
+      .replace(/\bbreeding facilities\b/gi, m => m[0] === 'B' ? 'Aviaries' : 'aviaries')
+      .replace(/\bbreeding facility\b/gi, m => m[0] === 'B' ? 'Aviary' : 'aviary');
+  }
+  // Le descrizioni di deposizione in portoghese non vanno confuse con la ninhada.
+  for (const [key, val] of Object.entries(D.pt)) {
+    if (typeof val !== 'string') continue;
+    D.pt[key] = val
+      .replace(/intervalo entre ninhadas/gi, 'intervalo entre ovos')
+      .replace(/dias após a ninhada/gi, 'dias após a postura')
+      .replace(/data da ninhada/gi, 'data de postura')
+      .replace(/data de ninhada/gi, 'data de postura');
+  }
+
+  // Uniforma anche le forme singolari spagnole, non solo il plurale già trattato.
+  for (const [key, val] of Object.entries(D.es)) {
+    if (typeof val !== 'string') continue;
+    D.es[key] = val
+      .replace(/\bpolluelo\b/gi, m => m[0] === 'P' ? 'Pichón' : 'pichón')
+      .replace(/\bpolluelos\b/gi, m => m[0] === 'P' ? 'Pichones' : 'pichones');
+  }
+  // Corregge in modo mirato le forme portoghesi: ninhada = covata, postura = deposizione.
+  Object.assign(D.pt, {
+    'Data deposizione':'Data de postura',
+    'Data deposizione (primo uovo)':'Data de postura (primeiro ovo)',
+    'Deposizione':'Postura',
+    'Intervallo tra deposizioni (giorni)':'Intervalo entre ovos (dias)',
+    'Non determinato':'Indeterminado','No determinado':'Indeterminado'
+  });
   // Ultima normalizzazione terminologica dopo tutti gli override dei dizionari.
   for (const [key, val] of Object.entries(D.es)) {
     if (typeof val === 'string') D.es[key] = val.replace(/intervalo entre puestas/gi, 'intervalo entre huevos');
@@ -1181,14 +1327,23 @@
       return msg[language];
     }
     // Valori di sesso salvati nel database: traduzione solo nel testo visualizzato.
+    const canonicalSexValues = {
+      'maschio':'Maschio','femmina':'Femmina','non determinato':'Non determinato','non determinata':'Non determinata',
+      'padre':'Padre','madre':'Madre','assente':'Assente','presente':'Presente',
+      'non registrato':'Non registrato','non registrata':'Non registrata','non indicato':'Non indicato','non indicata':'Non indicata'
+    };
     const sexOnly = String(value).trim();
-    if (DISPLAY_VALUES[language] && Object.prototype.hasOwnProperty.call(DISPLAY_VALUES[language], sexOnly)) return DISPLAY_VALUES[language][sexOnly];
+    const canonicalSexOnly = canonicalSexValues[sexOnly.toLocaleLowerCase('it-IT')] || sexOnly;
+    if (DISPLAY_VALUES[language] && Object.prototype.hasOwnProperty.call(DISPLAY_VALUES[language], canonicalSexOnly)) return DISPLAY_VALUES[language][canonicalSexOnly];
+    if (canonicalSexOnly !== sexOnly && Object.prototype.hasOwnProperty.call(dictionary, canonicalSexOnly)) return dictionary[canonicalSexOnly];
     // Righe dinamiche con sesso/parentela: conserva anelli, RNA, nomi e ogni dato libero.
-    const sexRow = String(value).match(/^(Maschio|Femmina|Padre|Madre|Sesso):\s*(Maschio|Femmina|Assente|Presente|Non registrato|Non registrata|Non indicato|Non indicata)(.*)$/);
+    const sexRow = String(value).match(/^(Maschio|Femmina|Padre|Madre|Sesso):\s*(Maschio|Femmina|Non determinato|Non determinata|Assente|Presente|Non registrato|Non registrata|Non indicato|Non indicata)(.*)$/i);
     if (sexRow && language !== 'it') {
+      const rowLabel = canonicalSexValues[sexRow[1].toLocaleLowerCase('it-IT')] || sexRow[1];
+      const rowValue = canonicalSexValues[sexRow[2].toLocaleLowerCase('it-IT')] || sexRow[2];
       const labels = {en:{Maschio:'Male',Femmina:'Female',Padre:'Father',Madre:'Mother',Sesso:'Sex'},es:{Maschio:'Macho',Femmina:'Hembra',Padre:'Padre',Madre:'Madre',Sesso:'Sexo'},fr:{Maschio:'Mâle',Femmina:'Femelle',Padre:'Père',Madre:'Mère',Sesso:'Sexe'},de:{Maschio:'Männchen',Femmina:'Weibchen',Padre:'Vater',Madre:'Mutter',Sesso:'Geschlecht'},pt:{Maschio:'Macho',Femmina:'Fêmea',Padre:'Pai',Madre:'Mãe',Sesso:'Sexo'}};
-      const vals = {en:{Maschio:'Male',Femmina:'Female',Assente:'Absent',Presente:'Present','Non registrato':'Not recorded','Non registrata':'Not recorded','Non indicato':'Not specified','Non indicata':'Not specified'},es:{Maschio:'Macho',Femmina:'Hembra',Assente:'Ausente',Presente:'Presente','Non registrato':'No registrado','Non registrata':'No registrada','Non indicato':'No indicado','Non indicata':'No indicada'},fr:{Maschio:'Mâle',Femmina:'Femelle',Assente:'Absente',Presente:'Présente','Non registrato':'Non enregistré','Non registrata':'Non enregistrée','Non indicato':'Non indiqué','Non indicata':'Non indiquée'},de:{Maschio:'Männchen',Femmina:'Weibchen',Assente:'Abwesend',Presente:'Vorhanden','Non registrato':'Nicht erfasst','Non registrata':'Nicht erfasst','Non indicato':'Nicht angegeben','Non indicata':'Nicht angegeben'},pt:{Maschio:'Macho',Femmina:'Fêmea',Assente:'Ausente',Presente:'Presente','Non registrato':'Não registado','Non registrata':'Não registada','Non indicato':'Não indicado','Non indicata':'Não indicada'}};
-      return (labels[language][sexRow[1]] || sexRow[1])+': '+(vals[language][sexRow[2]] || sexRow[2])+sexRow[3];
+      const vals = {en:{Maschio:'Male',Femmina:'Female',Assente:'Absent',Presente:'Present','Non registrato':'Not recorded','Non registrata':'Not recorded','Non indicato':'Not specified','Non indicata':'Not specified','Non determinato':'Undetermined','Non determinata':'Undetermined'},es:{Maschio:'Macho',Femmina:'Hembra',Assente:'Ausente',Presente:'Presente','Non registrato':'No registrado','Non registrata':'No registrada','Non indicado':'No indicado','Non indicada':'No indicada','Non determinato':'Indeterminado','Non determinata':'Indeterminada'},fr:{Maschio:'Mâle',Femmina:'Femelle',Assente:'Absente',Presente:'Présente','Non registrato':'Non enregistré','Non registrata':'Non enregistrée','Non indicato':'Non indiqué','Non indicata':'Non indiquée','Non determinato':'Indéterminé','Non determinata':'Indéterminée'},de:{Maschio:'Männchen',Femmina:'Weibchen',Assente:'Abwesend',Presente:'Vorhanden','Non registrato':'Nicht erfasst','Non registrata':'Nicht erfasst','Non indicato':'Nicht angegeben','Non indicata':'Nicht angegeben','Non determinato':'Unbestimmt','Non determinata':'Unbestimmt'},pt:{Maschio:'Macho',Femmina:'Fêmea',Assente:'Ausente',Presente:'Presente','Non registrato':'Não registado','Non registrata':'Não registada','Non indicado':'Não indicado','Non indicada':'Não indicada','Non determinato':'Indeterminado','Non determinata':'Indeterminada'}};
+      return (labels[language][rowLabel] || rowLabel)+': '+(vals[language][rowValue] || rowValue)+sexRow[3];
     }
     const mutationRow = String(value).match(/^M: (.*?) \/ F: (.*)$/);
     if (mutationRow && language !== 'it') {
@@ -1205,6 +1360,36 @@
     for (const [pattern, key] of dynamicLabels) if (pattern.test(String(value)) && dictionary[key]) return dictionary[key] + String(value).slice(key.length);
     const eggNumber = String(value).match(/^Uovo n\. (.+)$/);
     if (eggNumber) return (dictionary['Uovo n. '] || 'Uovo n. ') + eggNumber[1];
+    const simpleEggNumber = String(value).match(/^N\.\s*(\d+)$/);
+    if (simpleEggNumber) {
+      const prefix = {en:'No. ',es:'N.º ',fr:'N° ',de:'Nr. ',pt:'N.º '}[language] || 'N. ';
+      return prefix + simpleEggNumber[1];
+    }
+    const pdfProgress = String(value).match(/^Raccolta dei dati della stagione (\d+)\.\.\.$/);
+    if (pdfProgress) {
+      const text = {en:'Collecting data for season ',es:'Recopilando los datos de la temporada ',fr:'Collecte des données de la saison ',de:'Daten der Saison werden gesammelt: ',pt:'A recolher os dados da época '}[language];
+      if (text) return text + pdfProgress[1] + '...';
+    }
+    const pdfSuccess = String(value).match(/^PDF completo dell'allevamento per la stagione (\d+) generato correttamente\.$/);
+    if (pdfSuccess) {
+      const text = {
+        en:'The complete breeding PDF for season '+pdfSuccess[1]+' was generated successfully.',
+        es:'El PDF completo del criadero para la temporada '+pdfSuccess[1]+' se ha generado correctamente.',
+        fr:'Le PDF complet de l’élevage pour la saison '+pdfSuccess[1]+' a été généré avec succès.',
+        de:'Das vollständige Zucht-PDF für die Saison '+pdfSuccess[1]+' wurde erfolgreich erstellt.',
+        pt:'O PDF completo do viveiro para a época '+pdfSuccess[1]+' foi gerado com sucesso.'
+      };
+      return text[language] || value;
+    }
+    const ringPartsTitle = String(value).match(/^RNA: (.*?) · Anno: (.*?) · N\.: (.*)$/);
+    if (ringPartsTitle) {
+      const labels = {
+        en:['RNA: ',' · Year: ',' · No.: '], es:['RNA: ',' · Año: ',' · N.º: '],
+        fr:['RNA : ',' · Année : ',' · N° : '], de:['RNA: ',' · Jahr: ',' · Nr.: '],
+        pt:['RNA: ',' · Ano: ',' · N.º: ']
+      };
+      const a=labels[language]; if(a) return a[0]+ringPartsTitle[1]+a[1]+ringPartsTitle[2]+a[2]+ringPartsTitle[3];
+    }
     const chickTitle = String(value).match(/^Pullo - RNA: (.*?) · Anno: (.*?) · N\.: (.*)$/);
     if (chickTitle) {
       const labels = {en:['Chick - RNA: ',' · Year: ',' · No.: '],es:['Pichón - RNA: ',' · Año: ',' · N.º: '],fr:['Oisillon - RNA : ',' · Année : ',' · N° : '],de:['Jungvogel - RNA: ',' · Jahr: ',' · Nr.: '],pt:['Cria - RNA: ',' · Ano: ',' · N.º: ']};
@@ -1212,10 +1397,54 @@
     }
     if (Object.prototype.hasOwnProperty.call(dictionary, value)) return dictionary[value];
     // Conteggi variabili: traduce l'etichetta, preservando il numero.
-    let match = String(value).match(/^(\d+) soggetti$/);
-    if (match) return match[1] + ' ' + (language === 'en' ? 'birds' : language === 'es' ? 'aves' : language === 'fr' ? 'oiseaux' : language === 'de' ? 'Vögel' : language === 'pt' ? 'aves' : 'soggetti');
-    match = String(value).match(/^(\d+) coppie$/);
-    if (match) return match[1] + ' ' + (language === 'en' ? 'pairs' : language === 'es' ? 'parejas' : language === 'fr' ? 'couples' : language === 'de' ? 'Paare' : language === 'pt' ? 'casais' : 'coppie');
+    let match = String(value).match(/^(\d+)\s+(soggetto|soggetti)$/);
+    if (match) {
+      const n = Number(match[1]);
+      const forms = {
+        it: n === 1 ? 'soggetto' : 'soggetti', en: n === 1 ? 'bird' : 'birds',
+        es: n === 1 ? 'ave' : 'aves', fr: n === 1 ? 'oiseau' : 'oiseaux',
+        de: n === 1 ? 'Vogel' : 'Vögel', pt: n === 1 ? 'ave' : 'aves'
+      };
+      return match[1] + ' ' + (forms[language] || forms.it);
+    }
+    match = String(value).match(/^(\d+)\s+(coppia|coppie)$/);
+    if (match) {
+      const n = Number(match[1]);
+      const forms = {
+        it: n === 1 ? 'coppia' : 'coppie', en: n === 1 ? 'pair' : 'pairs',
+        es: n === 1 ? 'pareja' : 'parejas', fr: n === 1 ? 'couple' : 'couples',
+        de: n === 1 ? 'Paar' : 'Paare', pt: n === 1 ? 'casal' : 'casais'
+      };
+      return match[1] + ' ' + (forms[language] || forms.it);
+    }
+    // Messaggi genealogici con dettagli dinamici: traduce le etichette ma conserva gli anelli.
+    const genealogySync = String(value).match(/^Controllo genealogico non ancora disponibile: (.+?) non è ancora sincronizzato nell'archivio dei riproduttori\. Il salvataggio della stagione resta disponibile\.$/);
+    if (genealogySync) {
+      const translatedSubjects = genealogySync[1]
+        .replace(/\bmaschio\b/gi, ({en:'male',es:'macho',fr:'mâle',de:'Männchen',pt:'macho'}[language] || 'maschio'))
+        .replace(/\bfemmina\b/gi, ({en:'female',es:'hembra',fr:'femelle',de:'Weibchen',pt:'fêmea'}[language] || 'femmina'));
+      const messages = {
+        en:'Genealogy check is not yet available: '+translatedSubjects+' has not yet been synchronized with the breeding-bird archive. Season saving remains available.',
+        es:'La comprobación genealógica aún no está disponible: '+translatedSubjects+' todavía no se ha sincronizado con el archivo de reproductores. Se puede guardar la temporada.',
+        fr:'La vérification généalogique n’est pas encore disponible : '+translatedSubjects+' n’a pas encore été synchronisé avec l’archive des reproducteurs. L’enregistrement de la saison reste possible.',
+        de:'Die Abstammungsprüfung ist noch nicht verfügbar: '+translatedSubjects+' wurde noch nicht mit dem Zuchtvogelarchiv synchronisiert. Die Saison kann weiterhin gespeichert werden.',
+        pt:'A verificação genealógica ainda não está disponível: '+translatedSubjects+' ainda não foi sincronizado com o arquivo de reprodutores. A época pode continuar a ser guardada.'
+      };
+      return messages[language] || value;
+    }
+    const untransferredChicks = String(value).match(/^di cui (\d+) (pullo|pulli) non trasferit[oi]$/);
+    if (untransferredChicks) {
+      const n = Number(untransferredChicks[1]);
+      const one = n === 1;
+      const labels = {
+        en: one ? 'including 1 untransferred chick' : 'including '+n+' untransferred chicks',
+        es: one ? 'incluye 1 pichón no transferido' : 'incluye '+n+' pichones no transferidos',
+        fr: one ? 'dont 1 oisillon non transféré' : 'dont '+n+' oisillons non transférés',
+        de: one ? 'davon 1 nicht übertragener Jungvogel' : 'davon '+n+' nicht übertragene Jungvögel',
+        pt: one ? 'inclui 1 cria não transferida' : 'inclui '+n+' crias não transferidas'
+      };
+      return labels[language] || value;
+    }
     // Translate the complete duplicate-ring genealogy warning and preserve the count.
     const duplicateWarning = String(value).match(/^Attenzione: nell'archivio risultano (\d+) soggetti con questo stesso anello\. La ricerca è stata interrotta per evitare di associare la genealogia al soggetto sbagliato\.$/);
     if (duplicateWarning) {
@@ -1229,18 +1458,58 @@
       };
       return messages[language] || value;
     }
-    // Translate the complete egg-condition aggregate, preserving only numeric values.
+    // Translate the complete egg-condition aggregate with correct singular/plural forms.
     const eggAggregate = String(value).match(/^Uova feconde calcolate dagli esiti individuali\.\s+Uova registrate: (\d+);\s*integre: (\d+);\s*rotte: (\d+);\s*espulse: (\d+);\s*rimosse: (\d+)\.$/);
     if (eggAggregate) {
-      const n = eggAggregate.slice(1);
+      const n = eggAggregate.slice(1).map(Number);
+      const one = n.map(number => number === 1);
       const labels = {
-        en: 'Fertile eggs calculated from individual outcomes. Eggs recorded: '+n[0]+'; intact: '+n[1]+'; broken: '+n[2]+'; expelled: '+n[3]+'; removed: '+n[4]+'.',
-        es: 'Huevos fértiles calculados a partir de los resultados individuales. Huevos registrados: '+n[0]+'; intactos: '+n[1]+'; rotos: '+n[2]+'; expulsados: '+n[3]+'; retirados: '+n[4]+'.',
-        fr: 'Œufs fécondés calculés à partir des résultats individuels. Œufs enregistrés : '+n[0]+' ; intacts : '+n[1]+' ; cassés : '+n[2]+' ; expulsés : '+n[3]+' ; retirés : '+n[4]+'.',
-        de: 'Befruchtete Eier anhand der einzelnen Ergebnisse berechnet. Erfasste Eier: '+n[0]+'; intakt: '+n[1]+'; beschädigt: '+n[2]+'; aus dem Nest geworfen: '+n[3]+'; entfernt: '+n[4]+'.',
-        pt: 'Ovos férteis calculados com base nos resultados individuais. Ovos registados: '+n[0]+'; intactos: '+n[1]+'; partidos: '+n[2]+'; expulsos: '+n[3]+'; removidos: '+n[4]+'.'
+        en: 'Fertile eggs calculated from individual outcomes. '+(one[0]?'Egg recorded: ':'Eggs recorded: ')+n[0]+'; intact: '+n[1]+'; broken: '+n[2]+'; expelled: '+n[3]+'; removed: '+n[4]+'.',
+        es: 'Huevos fértiles calculados a partir de los resultados individuales. '+(one[0]?'Huevo registrado: ':'Huevos registrados: ')+n[0]+'; '+(one[1]?'intacto':'intactos')+': '+n[1]+'; '+(one[2]?'roto':'rotos')+': '+n[2]+'; '+(one[3]?'expulsado':'expulsados')+': '+n[3]+'; '+(one[4]?'retirado':'retirados')+': '+n[4]+'.',
+        fr: 'Œufs fécondés calculés à partir des résultats individuels. '+(one[0]?'Œuf enregistré : ':'Œufs enregistrés : ')+n[0]+' ; '+(one[1]?'intact':'intacts')+' : '+n[1]+' ; '+(one[2]?'cassé':'cassés')+' : '+n[2]+' ; '+(one[3]?'expulsé':'expulsés')+' : '+n[3]+' ; '+(one[4]?'retiré':'retirés')+' : '+n[4]+'.',
+        de: 'Befruchtete Eier anhand der einzelnen Ergebnisse berechnet. '+(one[0]?'Erfasstes Ei: ':'Erfasste Eier: ')+n[0]+'; intakt: '+n[1]+'; beschädigt: '+n[2]+'; aus dem Nest geworfen: '+n[3]+'; entfernt: '+n[4]+'.',
+        pt: 'Ovos férteis calculados com base nos resultados individuais. '+(one[0]?'Ovo registado: ':'Ovos registados: ')+n[0]+'; '+(one[1]?'intacto':'intactos')+': '+n[1]+'; '+(one[2]?'partido':'partidos')+': '+n[2]+'; '+(one[3]?'expulso':'expulsos')+': '+n[3]+'; '+(one[4]?'removido':'removidos')+': '+n[4]+'.'
       };
       return labels[language] || value;
+    }
+    // Dynamic egg and chick counters use the grammatical singular when the value is 1.
+    let itemCount = String(value).match(/^Uova:\s*(\d+)$/);
+    if (itemCount) {
+      const n = Number(itemCount[1]);
+      const word = {
+        en: n === 1 ? 'Egg' : 'Eggs',
+        es: n === 1 ? 'Huevo' : 'Huevos',
+        fr: n === 1 ? 'Œuf' : 'Œufs',
+        de: n === 1 ? 'Ei' : 'Eier',
+        pt: n === 1 ? 'Ovo' : 'Ovos'
+      }[language];
+      return word ? word+': '+n : value;
+    }
+    itemCount = String(value).match(/^Pulli:\s*(\d+)$/);
+    if (itemCount) {
+      const n = Number(itemCount[1]);
+      const word = {
+        en: n === 1 ? 'Chick' : 'Chicks',
+        es: n === 1 ? 'Pichón' : 'Pichones',
+        fr: n === 1 ? 'Oisillon' : 'Oisillons',
+        de: n === 1 ? 'Jungvogel' : 'Jungvögel',
+        pt: n === 1 ? 'Cria' : 'Crias'
+      }[language];
+      return word ? word+': '+n : value;
+    }
+    // Dynamic confirmation message after synchronising clutch eggs.
+    const syncedEggs = String(value).match(/^Covata salvata correttamente\. Uova sincronizzate: (\d+) registrate\.$/);
+    if (syncedEggs) {
+      const n = Number(syncedEggs[1]);
+      const one = n === 1;
+      const messages = {
+        en: 'Clutch saved successfully. '+n+(one?' egg synchronised.':' eggs synchronised.'),
+        es: 'La nidada se ha guardado correctamente. '+n+(one?' huevo sincronizado.':' huevos sincronizados.'),
+        fr: 'La couvée a été enregistrée avec succès. '+n+(one?' œuf synchronisé.':' œufs synchronisés.'),
+        de: 'Die Brut wurde erfolgreich gespeichert. '+n+(one?' Ei synchronisiert.':' Eier synchronisiert.'),
+        pt: 'Ninhada guardada com sucesso. '+n+(one?' ovo sincronizado.':' ovos sincronizados.')
+      };
+      return messages[language] || value;
     }
     // Translate dynamic clutch-card and chick summary strings without translating breeder-entered values.
     const templates = {
